@@ -1,0 +1,230 @@
+<!DOCTYPE HTML>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portofolio</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+        <style>
+            body 
+            {
+                background-color: #DDE2EB;
+                color: #000000;
+                font-family: 'Poppins', sans-serif;
+                margin: 0;
+            }
+            .logo
+            {
+                display: flex;
+                align-items: center;
+                gap: 15px;
+                background-color: white;
+                border-radius: 6px;
+                font-size: 25px;
+                margin: 0;
+            }
+            nav
+            {
+                display: flex;
+                background-color: white;
+                justify-content: space-between;     
+                align-items: center;
+                max-width: 2200px;
+                margin: 0 auto;
+                border-bottom: 1px solid #c1bbbb;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+                position: sticky;
+                top: 0;
+                z-index: 100;
+                padding: 20px 40px;
+            }
+            nav ul
+            {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                gap: 20px;
+                display: flex;
+                font-weight: 700;
+            }
+            nav a
+            {
+                display: inline-block;
+                text-decoration: none;
+                padding: 14px 25px;
+                margin-inline: 16px;
+                font-family: 'Poppins';
+                font-size: 22px;
+                color: rgb(0, 0, 0);
+                background-color: rgb(255, 255, 255);
+                border: 2.5px solid rgb(253, 253, 255);
+                border-radius: 8px;
+                border-color: #fdfdff;
+                transition: 0.5s;
+            }
+            nav a:hover
+            {
+                background-color: white;
+                color: rgb(83, 75, 236);
+            }
+            .header-profile
+            {
+                background-color: #FFFFFF;
+                padding: 30px;
+                text-align: left;
+                max-width: 800px;
+                margin: 40px auto;
+                border: 2px solid #c1bbbb;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+                border-radius: 25px;
+                box-sizing: border-box;
+            }
+            .header-profile h2
+            {
+                margin-top: 0;
+                margin-bottom: 20px
+            }
+            .profile-img
+            {
+                width: 150px;
+                height: 150px;
+                border-radius: 50%;
+                object-fit: cover;
+                border: 2px solid #000000;
+                display: block;
+                margin: 0;
+                flex-shrink: 0;
+            }
+            .profile-content
+            {
+                display: flex;
+                align-items: center;
+                gap: 40px;
+            }
+            .profile-teks h2
+            {
+                margin: 0 0 5px 0;
+                font-family: 'Poppins', sans-serif;
+            }
+            .profile-teks h3
+            {
+                margin: 0 0 10px 0;
+            }
+            .profile-teks p
+            {
+                margin: 0;
+                line-height: 1.5;
+            }
+            .audio-box
+            {
+                margin-top: 30px;
+                max-width: 400px;
+                background-color: #f1f5f9;
+                border: 1px solid #e2e8f0;
+                padding: 15px 12px;
+                border-radius: 10px;
+            }
+            .audio-box audio
+            {
+                width: 100%;
+                height: 36px;
+                display: block;
+            }
+            .body
+            {
+                background-color: #FFFFFF;
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                padding: 30px;
+                text-align: left;
+                max-width: 800px;
+                margin: 40px auto;
+                justify-content: flex-start;
+                border: 2px solid #c1bbbb;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+                border-radius: 25px;
+                box-sizing: border-box;
+                flex-direction: column;
+            }
+            .footer
+            {
+                background-color: #FFFFFF;
+                display: flex;
+                align-items: center;
+                gap: 30px;
+                padding: 30px;
+                text-align: left;
+                max-width: 800px;
+                margin: 40px auto;
+                justify-content: flex-start;
+                border: 2px solid #c1bbbb;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+                border-radius: 25px;
+                box-sizing: border-box;
+            }
+        </style>
+    </head>
+
+    <body>
+        <nav>
+            <div class="logo">
+                <span style="font-family: 'Poppins', sans-serif; font-weight: 700;">Portofolio</span>
+                <img src="IMG_20230218_230651.jpg" alt="Logo Profil" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 1px solid #000000;">
+            </div>
+            
+            <ul>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#vidio">Video</a></li>
+                <li><a href="#minat">Minat</a></li>
+                <li><a href="#cv">CV</a></li>
+            </ul>
+        </nav>
+
+        <div class="header">
+            <section id="tentang" class="header-profile">
+                <h2 style="border-bottom: 3px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 15px;">About Me</h2>
+                <div class="profile-content">
+                    <img src="IMG_20230218_230651.jpg" alt="Profil" class="profile-img">
+                    <div class="profile-teks">
+                        <h2  style="font-family: 'Poppins', sans-serif;">Haloo, Perkenalkan</h2>
+                        <p><h3>Saya Muhammad Arzu Ziaur Rohman</h3></p>
+                        <p>biasa dipanggil Arzu. Saya mahasiswa Teknik Informatika di PENS semester 1. Saat ini saya lagi fokus belajar dasar pembuatan website menggunakan HTML dan CSS.</p>
+                        <div class="audio-box">
+                            <audio controls>
+                                <source src="where we are x one thing x snap x ghost x strong - Slowed_spotdown.org.mp3" type="audio/mpeg">
+                            </audio>
+                        </div>
+                    </div>  
+                </div>
+            </section>
+        </div>
+
+        <div class="body">
+            <section id="vidio" class="body-vidio">
+                <h2 style="border-bottom: 3px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 15px;">Vidio Introduction</h2>
+                <iframe width="700" height="315" src="https://www.youtube.com/embed/P6LNuIbBnEk?si=ttW0CrH_f27_XcYc" title="youtube vidio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </section>
+            
+            <section id="minat" class="body-vidio">
+                <h2 style="border-bottom: 3px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 15px;">Vidio Minat</h2>
+                <iframe width="700" height="315" src="https://www.youtube.com/embed/DjnKygsSb6M?si=WeQgOjItbz-7xglH" title="youtube vidio" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </section>
+        </div>
+
+        <div class="footer">
+            <section id="cv" class="footer-cv">
+            <h2 style="border-bottom: 3px solid #e2e8f0; padding-bottom: 10px; margin-bottom: 15px;">CV</h2>
+            <embed src="CV_Muhammad Arzu Ziaur Rohman.pdf" width="700" height="315">
+            </section>
+        </div>
+
+        <footer>
+                <p style="text-align: center; padding: 30px 20px; color: #666666; font-size: 14px; margin-top: 20px;">&copy; 2026 Muhammad Arzu Ziaur Rohman. All rights reserved.</p>
+        </footer>    
+    </body>
+</html>
