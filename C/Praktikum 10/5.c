@@ -24,3 +24,4 @@ int main()
     printf("Jumlah Spasi : %d\n", jumlah_spasi);
 
 }
+

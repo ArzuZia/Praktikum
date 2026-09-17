@@ -8,3 +8,4 @@ int main()
         printf(" %c", huruf);
 
 }
+

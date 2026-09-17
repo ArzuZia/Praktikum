@@ -18,3 +18,4 @@ int main()
 
     printf("Hasil penjumlahan : %d", total_angka);
 }
+

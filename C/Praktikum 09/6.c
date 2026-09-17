@@ -51,3 +51,4 @@ int main()
 
     printf("Indeks Prestasi Semester : %.2f\n", ips);
 }
+

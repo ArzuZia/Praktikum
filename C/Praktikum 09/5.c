@@ -32,3 +32,4 @@ int main()
         printf(" %d adalah bukan angka prima\n", angka);
     }
 }
+

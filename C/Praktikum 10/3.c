@@ -44,3 +44,4 @@ int main()
     printf("Angka Max : %d\n", max);
     printf("Angka Min : %d\n", min);
 }
+

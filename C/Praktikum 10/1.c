@@ -12,3 +12,4 @@ int main()
         printf("Karakter yang diketik : %c \n", huruf);
     }
 }
+
