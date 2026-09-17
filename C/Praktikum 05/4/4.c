@@ -17,3 +17,5 @@ int main()
         printf("Bilangan pertama merupakan kelipatan persekutuan bilangan kedua");
     }
 }
+
+

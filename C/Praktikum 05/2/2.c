@@ -15,3 +15,5 @@ int main()
             printf("Angka %d adalah ganjil", angka);
         }
 }
+
+

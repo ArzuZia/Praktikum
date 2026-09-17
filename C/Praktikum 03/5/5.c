@@ -13,3 +13,5 @@ int main()
     d = b * b - 4 * a * c;
     printf("\n Diskriminan : %.3f", d);
 }
+
+

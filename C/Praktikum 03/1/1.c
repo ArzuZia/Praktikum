@@ -10,3 +10,5 @@ int main()
     printf("Nominal dalam rupiah: %.2f\n", uang_rupiah);
     return 0;
 }
+
+

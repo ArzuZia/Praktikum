@@ -21,3 +21,5 @@ int main()
     printf("\nDiskon yang anda dapatkan : %.0f", diskon);
     printf("\nHarga akhir setelah diskon %.0f", total_nominal);
 }
+
+

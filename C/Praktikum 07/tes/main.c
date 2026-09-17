@@ -50,3 +50,5 @@ int main()
             printf("Total yang harus anda bayar : %.0f", totalbayar);
     }
 }
+
+

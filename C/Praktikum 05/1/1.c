@@ -20,3 +20,5 @@ int main()
                     printf("Angka %i bernilai 0", angka);
                 }
 }
+
+
