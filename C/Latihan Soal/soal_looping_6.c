@@ -2,7 +2,7 @@
 
 int main()
 {
-    int number = -1, urutan = 1, total_number = 0;
+    int number = 1, urutan = 1, total_number = 0;
 
     while(number!=0)
     {
