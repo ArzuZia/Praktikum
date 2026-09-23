@@ -2,18 +2,29 @@
 
 int main()
 {
-    int huruf, hitungan = 0;
+    char kar;
 
-    printf("Ketik apapun disini : \n");
-
-    huruf = getchar();
-
-    while(huruf != '\n')
+    do
     {
-        hitungan = hitungan + 1;
-        printf("Memproses %c \n", huruf);
+        int huruf, hitungan = 0;
+
+        printf("Ketik apapun disini : ");
 
         huruf = getchar();
+
+        while(huruf != '\n')
+        {
+            hitungan = hitungan + 1;
+            printf("Memproses %c \n", huruf);
+
+            huruf = getchar();
+        }
+            printf("Total huruf : %d \n", hitungan);
+
+            printf("Ulangi program ? (y/t) : ");
+            scanf(" %c", &kar);
+            while(getchar() != '\n');
     }
-    printf("Total huruf : %d ", hitungan);
+    while(kar != 't' && kar != 'T');
+    printf("Program Selesai");
 }
