@@ -21,13 +21,12 @@ int main()
                 printf(" %d ", o);
             }
             printf("\n");
-
-            printf("\nulangi : ");
-            scanf(" %c", &kar);
-            while(getchar() != '\n');
         }
+        printf("\nUlangi program ? (y/t) : ");
+        scanf(" %c", &kar);
+        while(getchar() != '\n');
 
     }
-    while(kar == 'Y');
+    while(kar != 't' && kar != 'T');
     printf("Selesai");
 }

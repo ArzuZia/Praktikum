@@ -2,17 +2,28 @@
 
 int main()
 {
-    int tingkat, i, o, p;
 
-    printf("Berapa tingkat : ");
-    scanf("%d", &tingkat);
+    char kar;
 
-    for(i = 1; i <= tingkat; i++)
-    {
-        for(o = 1; o <= i; o++)
+    do
+    {   
+        int tingkat, i, o, p;
+
+        printf("Berapa tingkat : ");
+        scanf("%d", &tingkat);
+
+        for(i = 1; i <= tingkat; i++)
         {
-            printf(" %d ", i);
+            for(o = 1; o <= i; o++)
+            {
+                printf(" %d ", i);
+            }
+            printf("\n");
         }
-        printf("\n");
+        printf("Ulangi program ? (y/t) : ");
+        scanf(" %c", &kar);
+        while(getchar() != '\n');
     }
+    while(kar != 't' && kar != 'T');
+    printf("Program Selesai");
 }
