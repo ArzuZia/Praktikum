@@ -31,7 +31,7 @@ nav
 }
 .card-profil {
     width: 100% !important;
-    min-height: 500px;
+    min-height: 200px;
     background-color: rgba(255, 255, 255, 0.4) !important;
     border: 1px solid rgba(255, 255, 255, 0.6) !important;
     border-radius: 15px;
@@ -41,17 +41,20 @@ nav
 }
 .card-profil h4, .card-profil h5, .card-profil p 
 {
-    color: #000000 !important;
     font-weight: 500;
     line-height: 1.6;
     letter-spacing: 0.3px;
     -webkit-font-smoothing: antialiased;
 }
+.card-profil h5, card-profil p
+{
+    color: #000000;
+}
 .card-profil h4 
 {
     color: #0f172a !important;
 }
-.profilecircle
+.profilecircle /*buat foto profil*/
 {
     width: 150px;
     height: 150px;
