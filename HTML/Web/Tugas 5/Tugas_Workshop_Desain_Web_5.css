@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*
+{
+    box-sizing: border-box;
+}
+.picture
+{
+    background-image: url('beauty scene.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    background-repeat:  no-repeat;
+    background-attachment: fixed;
+}
+body
+{
+    background-color: rgb(255, 255, 255);
+    font-family: 'Poppins', sans-serif;
+}
+nav
+{
+    box-shadow: 0 4px 8px 0 rgba(37, 37, 37, 0.2), 0 6px 20px 0 rgba(37, 37, 37, 0.19);
+    backdrop-filter: blur(1px);
+}
+.navbar-nav .nav-link:hover 
+{
+    background-color: hsl(205, 83%, 28%);
+    color: #ffffff !important;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+.card-profil {
+    width: 100% !important;
+    min-height: 500px;
+    background-color: rgba(255, 255, 255, 0.4) !important;
+    border: 1px solid rgba(255, 255, 255, 0.6) !important;
+    border-radius: 15px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(1px);
+    -webkit-backdrop-filter: blur(1px);
+}
+.card-profil h4, .card-profil h5, .card-profil p 
+{
+    color: #000000 !important;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0.3px;
+    -webkit-font-smoothing: antialiased;
+}
+.card-profil h4 
+{
+    color: #0f172a !important;
+}
+.profilecircle
+{
+    width: 150px;
+    height: 150px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    background-image: url('IMG-20260617-WA0002.jpg');
+    background-position: center top;
+    background-size: cover;
+}
