@@ -46,7 +46,7 @@ nav
     letter-spacing: 0.3px;
     -webkit-font-smoothing: antialiased;
 }
-.card-profil h5, card-profil p
+.card-profil h5, .card-profil p
 {
     color: #000000;
 }
@@ -62,4 +62,42 @@ nav
     background-image: url('IMG-20260617-WA0002.jpg');
     background-position: center top;
     background-size: cover;
+}
+.btn-custom 
+{ 
+    background: linear-gradient(135deg, #9bf0e9, #c3f1fd); 
+    border: none; 
+    color: black;
+    padding: 10px 24px;
+    margin: 5px; 
+    border-radius: 40px; 
+    cursor: pointer; 
+    transition: all 0.3s;
+    position: relative;
+} 
+.btn-custom:hover
+{ 
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 15px rgba(0,0,0,0.2); 
+}
+.btn-custom::after 
+{
+    content: attr(data-tooltip);
+    position: absolute;
+    bottom: 120%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+}
+.btn-custom:hover::after {
+    opacity: 1;
+    visibility: visible;
 }
