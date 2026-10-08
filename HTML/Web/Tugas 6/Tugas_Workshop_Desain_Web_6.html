@@ -3,48 +3,519 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Profil Politeknik Elektronika Negeri Surabaya (PENS)">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="Tugas_Workshop_Desain_Web_6.css" rel="stylesheet">
-    <title>ProfileCampus</title>
+    <title>Profil Kampus | PENS</title>
 </head>
 
-<body>
-    <nav class="navbar navbar-expand-lg sticky-top navbar-custom">
-        <div class="container-fluid px-lg-3">
+<body data-bs-spy="scroll" data-bs-target="#navMenu" data-bs-root-margin="-40% 0px -55% 0px" tabindex="0">
+    <nav class="navbar navbar-expand-lg sticky-top menu" id="navMenu">
+        <div class="container">
 
-            <a class="navbar-brand d-flex flex-column align-items" href="#"><img src="logo_pens_putih.png" alt="Logo" height="30">
-                <div style="font-size: 12px; line-height: 1;">pens</div>
+            <a class="navbar-brand" href="#beranda">
+                <img src="logo_pens_putih.png" alt="Logo PENS" height="46">
             </a>
 
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-                <div class="collapse navbar-collapse" id="menu">
-                    <ul class="navbar-nav ms-auto align-items-lg-center navbar-color-list">
-                        <li class="nav-item ms-lg-3 navbar-animation"><a class="nav-link" href="#tentang-pens">Tentang PENS</a></li>
-                        <li class="nav-item ms-lg-3 navbar-animation"><a class="nav-link" href="#program-studi">Program Studi</a></li>
-                        <li class="nav-item ms-lg-3 navbar-animation"><a class="nav-link" href="#galeri">Galeri</a></li>
-                        <li class="nav-item ms-lg-3 navbar-animation"><a class="nav-link" href="#kontak">Kontak</a></li>
-                    </ul>
-                </div>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link menu-animasi" href="#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link menu-animasi" href="#tentang-pens">Tentang PENS</a></li>
+                    <li class="nav-item"><a class="nav-link menu-animasi" href="#program-studi">Program Studi</a></li>
+                    <li class="nav-item"><a class="nav-link menu-animasi" href="#galeri">Galeri</a></li>
+                    <li class="nav-item"><a class="nav-link menu-animasi" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
 
         </div>
     </nav>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <header class="hero" id="beranda">
+        <div class="container">
+            <div class="row align-items-center g-5">
 
-    <section class="container" id="tentang-pens">
+                <div class="col-lg-7">
+                    <span class="badge-hero mb-3">Kampus Vokasi Teknologi · Surabaya</span>
+                    <h1 class="mt-3 mb-3">
+                        <span class="text-biru">POLITEKNIK</span>
+                        <span class="text-kuning">ELEKTRONIKA</span>
+                        <span class="text-biru">NEGERI SURABAYA</span>
+                    </h1>
 
-        <div>
-            <img class="picture" src="politeknik-elektronika-negeri-surabaya.png" alt="politeknikelektronikanegerisurabaya" width="700" height="700">
+                    <p class="lead mb-4">Kampus politeknik berbasis teknologi elektro dan informatika, lahir dari kerja sama Indonesia dan Jepang sejak 1984.</p>
+
+                    <a href="#tentang-pens" class="btn btn-utama me-2 mb-2">Kenali Kami</a>
+                    <a href="#program-studi" class="btn btn-garis mb-2">Lihat Program Studi</a>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="row g-3">
+                        <div class="col-6">
+                            <div class="stat-kotak">
+                                <div class="stat-angka">1984</div>
+                                <div class="stat-label">Awal Sejarah</div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-kotak">
+                                <div class="stat-angka">22</div>
+                                <div class="stat-label">Program Studi</div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-kotak">
+                                <div class="stat-angka">10 ha</div>
+                                <div class="stat-label">Lahan Awal</div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="stat-kotak">
+                                <div class="stat-angka">D3–S3</div>
+                                <div class="stat-label">Jenjang Tersedia</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
         </div>
+    </header>
 
-        <div>
-            <h1>POLITEKNIK ELEKTRONIKA NEGERI SURABAYA</h1>
-            <P></P>
+    <section id="tentang-pens">
+        <div class="container">
+
+            <span class="label-section">Tentang Kampus</span>
+            <h2 class="judul-section mb-5">Sejarah <span class="text-biru">P</span><span class="text-kuning">E</span><span class="text-biru">NS</span> </h2>
+
+            <div class="row g-5 align-items-start">
+
+                <div class="col-lg-5">
+                    <img class="img-fluid gambar w-100" src="politeknik-elektronika-negeri-surabaya.png" alt="Politeknik Elektronika Negeri Surabaya">
+                </div>
+
+                <div class="col-lg-7 teks-sejarah">
+                    <p class="lead fw-medium">Awal sejarah PENS dimulai pada tahun 1984. Japan International Cooperation Agency (JICA), badan kerja sama internasional yang didirikan pemerintah Jepang tahun 1974 guna membantu pembangunan negara-negara berkembang, berencana untuk membangun pendidikan politeknik di Indonesia dan memberikan hibah untuk pengembangan politeknik.</p>
+
+                    <p>Bantuan hibah dan kerja sama dari JICA ini sempat ditawarkan ke beberapa kampus, namun mereka tidak segera menerima karena alasan tidak memiliki lahan yang cukup. Akhirnya bantuan dan hibah tersebut jatuh ke Institut Teknologi Sepuluh Nopember (ITS) Surabaya, yang bersedia menyediakan lahan sebesar 10 hektar untuk pembangunan politeknik.</p>
+
+                    <p>Sebelum dijatuhkannya pilihan ke ITS, diawali pembicaraan oleh Sekretaris Dirjen Pendidikan Tinggi saat itu, Ir. Oetomo Djajanegara, dengan Ketua Jurusan Teknik Elektro FTI ITS, Ir. Syarifuddin Machmud Syah, M.Sc., yang saat itu ditugaskan mengurus program percepatan insinyur di Ditjen Pendidikan Tinggi.</p>
+
+                    <div class="collapse" id="sejarahLanjut">
+                        <p>Beliau mengatakan ke pak Syarifuddin tentang rencana JICA untuk pembangunan politeknik dengan memberikan hibah 2,5 miliar yen, tetapi dengan syarat pihak perguruan tinggi harus menyediakan lahan untuk pembangunan tersebut.</p>
+
+                        <p>Pak Syarifuddin kemudian menyampaikan ke Rektor ITS saat itu, Ir. Hariono Sigit, BS. Beliau langsung menyambut positif dan bersedia menerima hibah tersebut untuk pembangunan politeknik di ITS dengan menyediakan lahan sebesar 10 hektar. Beliau juga langsung menunjuk pak Syarifuddin untuk mengawal rencana pengembangan politeknik tersebut.</p>
+
+                        <p>Pihak JICA kemudian menindaklanjuti dengan mengadakan pertemuan formal dengan jajaran pimpinan ITS. Tim JICA, yang diketuai oleh Prof. Y. Naito dari Tokyo Institute of Technology, kemudian melakukan pengamatan dan studi kelayakan pada tahun 1986. Setahun berikutnya JICA menyetujui untuk menjalin kerja sama dengan ITS untuk pembangunan dan pengembangan politeknik.</p>
+
+                        <p>Persetujuan itu kemudian ditindaklanjuti dengan pembangunan gedung baru politeknik sebagai sarana perkuliahan. Dalam kerja sama, pihak JICA mempunyai banyak persyaratan. Pak Syarifudin yang mengurus semua pemenuhan syarat tersebut. Salah satu syarat yang diajukan JICA adalah soal kualitas gedung yang harus berstandar Jepang.</p>
+
+                        <p>JICA mensyaratkan standar pembangunan gedung untuk politeknik sebesar Rp 50 juta/m2, dimana saat itu harga standar bangunan di Indonesia masih Rp 2 juta/m2. Karena bantuan internasional, pengawas pembangunan harus dari Pemerintah Provinsi. Pak Syarifudin melibatkan dosen-dosen Teknik Elektro ITS untuk merealisasikan pembangunan gedung politeknik tersebut.</p>
+
+                        <p>Selain mempersyaratkan standar kualitas bangunan yang tinggi, pihak JICA juga meminta lulusan politeknik nantinya bisa diterima industri. Alumni Teknik Elektro ITS yang bekerja di Telkom, PLN, Panggung Elektronik, dan lainnya, turut membantu dengan membuat surat pernyataan bahwa mereka bersedia menerima lulusan politeknik, sesuai dengan ketentuan yang berlaku di perusahaan.</p>
+
+                        <p>Problem selanjutnya adalah tidak adanya dosen. Untuk mengatasi masalah ini, beberapa dosen D3 Elektro diboyong ke politeknik. Sebanyak lima dosen diperbantukan, yaitu Mohammad Nuh, Heri Mauridhy, Heny Oetami, Gatot Kusraharjo, dan Siti Halimah. Selain lima nama yang tetap merangkap jadi dosen elektro ITS, baru kemudian masuk dosen-dosen baru seperti Son Kuswadi, Titon Dutono, dan Dadet Pramadihanto.</p>
+
+                        <p>Mengenai bidang kekhususan politeknik itu sendiri, dipilihlah Politeknik Elektro sebagai bidang pengembangan pada politeknik yang dibangun. Saat itu, ITS mempunyai 5 fakultas: FMIPA, FTI, Teknik Sipil Perencanaan, Perkapalan, dan FNGT (Fakultas Non Gelar Teknologi). Adalah Ir. Susanto, saat itu menjabat sebagai Dekan FNGT, akhirnya diberikan amanah untuk memimpin Politeknik Elektro yang akan segera dibangun itu.</p>
+                    </div>
+
+                    <button class="btn btn-utama mt-2" type="button" data-bs-toggle="collapse" data-bs-target="#sejarahLanjut" aria-expanded="false" aria-controls="sejarahLanjut">
+                        Baca Selengkapnya
+                    </button>
+                </div>
+            </div>
+
+            <div class="row g-4 mt-4">
+                <div class="col-md-4">
+                    <div class="kartu-fakta">
+                        <div class="ikon mb-2">🤝</div>
+                        <h5>Kerja Sama JICA</h5>
+                        <p class="mb-0 text-secondary">Hibah dari badan kerja sama internasional pemerintah Jepang untuk pengembangan politeknik di Indonesia.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="kartu-fakta">
+                        <div class="ikon mb-2">🏗️</div>
+                        <h5>Lahan 10 Hektar</h5>
+                        <p class="mb-0 text-secondary">ITS menyediakan lahan seluas 10 hektar sebagai syarat pembangunan politeknik.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="kartu-fakta">
+                        <div class="ikon mb-2">💴</div>
+                        <h5>Hibah 2,5 Miliar Yen</h5>
+                        <p class="mb-0 text-secondary">Dengan standar bangunan berkualitas Jepang dan lulusan yang siap diterima industri.</p>
+                    </div>
+                </div>
+            </div>
+
         </div>
-
     </section>
+
+    <section id="program-studi">
+        <div class="container">
+
+            <span class="label-section">Pendidikan</span>
+            <h2 class="judul-section mb-5">Program <span class="text-kuning">Studi</span></h2>
+
+            <h3 class="judul-tabel mb-3"><span class="jenjang">D3</span> Program Studi D3</h3>
+            <div class="pembungkus-tabel mb-5">
+                <div class="table-responsive">
+                    <table class="table table-striped table-hover align-middle table-tema">
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Program Studi</th>
+                                <th>Departemen</th>
+                                <th>Jenjang</th>
+                                <th>Akreditasi</th>
+                                <th>Lama Studi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td class="fw-semibold">Teknik Elektronika</td>
+                                <td>DTE (Teknik Elektro)</td>
+                                <td>D3</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>3 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td class="fw-semibold">Teknik Elektro Industri</td>
+                                <td>DTE (Teknik Elektro)</td>
+                                <td>D3</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>3 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td class="fw-semibold">Teknik Informatika</td>
+                                <td>DTIK (Teknik Informatika dan Komputer)</td>
+                                <td>D3</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>3 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td class="fw-semibold">Teknik Telekomunikasi</td>
+                                <td>DTE (Teknik Elektro)</td>
+                                <td>D3</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>3 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td class="fw-semibold">Teknologi Multimedia dan Broadcasting</td>
+                                <td>DTMK (Teknologi Multimedia Kreatif)</td>
+                                <td>D3</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>3 tahun</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <h3 class="judul-tabel mb-3"><span class="jenjang">D4</span> Program Studi D4</h3>
+            <div class="pembungkus-tabel mb-5">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-sm align-middle mb-0">
+                        <thead class="table-warning">
+                            <tr>
+                                <th>No</th>
+                                <th>Program Studi</th>
+                                <th>Departemen</th>
+                                <th>Jenjang</th>
+                                <th>Akreditasi</th>
+                                <th>Lama Studi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td class="fw-semibold">Bisnis Digital</td>
+                                <td>DTMK (Teknologi Multimedia Kreatif)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-belum">-</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td class="fw-semibold">Sains Data Terapan</td>
+                                <td>DTIK (Teknik Informatika dan Komputer)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-baik">Baik Sekali</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td class="fw-semibold">Sistem Pembangkit Energi</td>
+                                <td>DTME (Teknik Mekanika dan Energi)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td class="fw-semibold">Teknik Elektro Industri</td>
+                                <td>DTE (Teknik Elektro)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td class="fw-semibold">Teknik Elektronika</td>
+                                <td>DTE (Teknik Elektro)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td class="fw-semibold">Teknik Informatika</td>
+                                <td>DTIK (Teknik Informatika dan Komputer)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>7</td>
+                                <td class="fw-semibold">Teknik Komputer</td>
+                                <td>DTIK (Teknik Informatika dan Komputer)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>8</td>
+                                <td class="fw-semibold">Teknik Mekatronika</td>
+                                <td>DTME (Teknik Mekanika dan Energi)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>9</td>
+                                <td class="fw-semibold">Teknik Telekomunikasi</td>
+                                <td>DTE (Teknik Elektro)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>10</td>
+                                <td class="fw-semibold">Teknologi Game</td>
+                                <td>DTMK (Teknologi Multimedia Kreatif)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>11</td>
+                                <td class="fw-semibold">Teknologi Rekayasa Internet</td>
+                                <td>DTE (Teknik Elektro)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-baik">Baik Sekali</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>12</td>
+                                <td class="fw-semibold">Teknologi Rekayasa Keselamatan</td>
+                                <td>DTE (Teknik Elektro)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-belum">-</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>13</td>
+                                <td class="fw-semibold">Teknologi Rekayasa Multimedia</td>
+                                <td>DTMK (Teknologi Multimedia Kreatif)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-baik">Baik Sekali</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>14</td>
+                                <td class="fw-semibold">Teknologi Rekayasa Perancangan Manufaktur</td>
+                                <td>DTME (Teknik Mekanika dan Energi)</td>
+                                <td>D4</td>
+                                <td><span class="akre akre-belum">-</span></td>
+                                <td>4 tahun</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <h3 class="judul-tabel mb-3"><span class="jenjang">S2 · S3</span> Program Studi S2 dan S3</h3>
+            <div class="pembungkus-tabel">
+                <div class="table-responsive">
+                    <table class="table table-borderless align-middle">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>No</th>
+                                <th>Program Studi</th>
+                                <th>Departemen</th>
+                                <th>Jenjang</th>
+                                <th>Akreditasi</th>
+                                <th>Lama Studi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="table-warning">
+                                <td>1</td>
+                                <td class="fw-semibold">Teknik Elektro</td>
+                                <td>DTE (Teknik Elektro)</td>
+                                <td>S2</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>2 tahun</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td class="fw-semibold">Teknik Informatika dan Komputer</td>
+                                <td>DTIK (Teknik Informatika dan Komputer)</td>
+                                <td>S2</td>
+                                <td><span class="akre akre-unggul">Unggul</span></td>
+                                <td>2 tahun</td>
+                            </tr>
+                            <tr class="table-warning">
+                                <td>3</td>
+                                <td class="fw-semibold">Sistem Siber-Fisik</td>
+                                <td>DTE (Teknik Elektro)</td>
+                                <td>S3</td>
+                                <td><span class="akre akre-terakre">Terakreditasi</span></td>
+                                <td>3 tahun</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="galeri">
+        <div class="container">
+
+            <span class="label-section">Galeri</span>
+            <h2 class="judul-section mb-5">Galeri <span class="text-kuning">PENS</span></h2>
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-4">
+
+                <div class="col">
+                    <div class="item-galeri" data-bs-toggle="modal" data-bs-target="#modalGaleri">
+                        <img src="Gedung-PENS.jpg" alt="Gedung Kampus">
+                        <div class="keterangan">Gedung Kampus</div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="item-galeri" data-bs-toggle="modal" data-bs-target="#modalGaleri">
+                        <img src="Lab-PENS.jpg" alt="Laboratorium">
+                        <div class="keterangan">Laboratorium</div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="item-galeri" data-bs-toggle="modal" data-bs-target="#modalGaleri">
+                        <img src="Perpus-PENS.jpeg" alt="Perpustakaan">
+                        <div class="keterangan">Perpustakaan</div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="item-galeri" data-bs-toggle="modal" data-bs-target="#modalGaleri">
+                        <img src="Kegiatan-PENS.jpg" alt="Kegiatan Mahasiswa">
+                        <div class="keterangan">Kegiatan Mahasiswa</div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="item-galeri" data-bs-toggle="modal" data-bs-target="#modalGaleri">
+                        <img src="Area-PENS.jpg" alt="Area Kampus">
+                        <div class="keterangan">Area Kampus</div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="item-galeri" data-bs-toggle="modal" data-bs-target="#modalGaleri">
+                        <img src="Wisuda-PENS.jpeg" alt="Wisuda">
+                        <div class="keterangan">Wisuda</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="modal fade" id="modalGaleri" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 bg-transparent">
+                <div class="modal-body p-0 position-relative">
+                    <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3 z-3" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                    <img id="fotoBesar" src="" class="img-fluid rounded-4 w-100" alt="Foto galeri">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="kontak">
+        <div class="container">
+            <div class="row g-5">
+
+                <div class="col-lg-4">
+                    <img src="logo_pens_putih.png" alt="Logo PENS" height="50" class="mb-3">
+                    <p>Politeknik Elektronika Negeri Surabaya, kampus vokasi di bidang teknologi elektro, informatika, multimedia, dan energi.</p>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <h5>Tautan</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#tentang-pens">Tentang PENS</a></li>
+                        <li class="mb-2"><a href="#program-studi">Program Studi</a></li>
+                        <li class="mb-2"><a href="#galeri">Galeri</a></li>
+                        <li class="mb-2"><a href="https://www.pens.ac.id" target="_blank" rel="noopener">Website Resmi</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-5">
+                    <h5>Hubungi Kami</h5>
+                    <div class="item-kontak"><span>Kampus PENS, Jl. Raya ITS, Keputih, Sukolilo, Surabaya 60111</span></div>
+                    <div class="item-kontak"><span>031 - 5947280</span></div>
+                    <div class="item-kontak"><span>0811 3330 5005</span></div>
+                    <div class="item-kontak"><span>kesekretariatan@pens.ac.id</span></div>
+                    <div class="item-kontak"><span>humas@pens.ac.id</span></div>
+                </div>
+
+            </div>
+
+            <div class="garis-footer d-flex flex-column flex-md-row justify-content-center gap-2">
+                <span>&copy; 2026 Politeknik Elektronika Negeri Surabaya.</span>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#beranda" class="ke-atas" aria-label="Kembali ke atas">↑</a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        
+        document.querySelectorAll('.item-galeri').forEach(function (item) {
+            item.addEventListener('click', function () {
+                document.getElementById('fotoBesar').src = item.querySelector('img').src;
+            })
+        })
+    </script>
 </body>
 </html>
