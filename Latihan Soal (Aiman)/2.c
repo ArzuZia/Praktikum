@@ -2,7 +2,8 @@
 
 int main()
 {
-    float j, k, wd, wf;
+    float j, k, wd;
+    int menit, wf;
 
     printf("input Jarak (Km) : ");
     scanf("%f", &j);
@@ -10,8 +11,9 @@ int main()
     scanf("%f", &k);
 
     wd = j / k;
-    wf = j / k;
+    wf = (int)wd;
+    menit = (wd - wf) * 60 + 0.5;
 
     printf("Waktu (Jam) : %.2f Jam\n", wd);
-    printf("Waktu (Jam dan Menit) : %.2f Jam %.2f Menit", wf, wf);
+    printf("Waktu (Jam dan Menit) : %d Jam %d Menit\n", wf, menit);
 }
