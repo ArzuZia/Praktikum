@@ -9,7 +9,7 @@ int main()
     printf("Masukkan berapa kali perulangan : ");
     scanf("%d", &jumlah);
 
-    for(int i = 0; i < jumlah; i++)
+    for (int i = 0; i < jumlah; i++)
     {
         menu();
     }
