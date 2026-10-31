@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pustaka Senja - Ruang Baca Anggota</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-pustaka">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-book-half me-2"></i>Pustaka Senja
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="katalog.html">Rekomendasi Buku</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pinjaman-saya.html">Peminjaman Saya</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#ulasan">Ulasan</a>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <div class="user-profile">
+                            <div class="user-avatar">AZ</div>
+                            <span class="text-white">Arzu Zia</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-pustaka">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="hero-label">RUANG BACA ANGGOTA</div>
+                    <h1>Selamat datang, Arzu Zia. Buku apa yang ingin kamu temukan?</h1>
+                    <p class="hero-subtitle">Dari halaman pertama, selalu ada hal baru untuk dibawa pulang</p>
+                    
+                    <div class="search-box">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="Cari judul buku atau nama penulis...">
+                            </div>
+                            <div class="col-md-3">
+                                <select class="form-select">
+                                    <option>Semua genre</option>
+                                    <option>Novel Indonesia</option>
+                                    <option>Pengembangan Diri</option>
+                                    <option>Sastra</option>
+                                    <option>Teknologi</option>
+                                </select>
+                            </div>
+                            <div class="col-md-3">
+                                <a href="katalog.html" class="btn btn-pustaka w-100">Cari Buku</a>
+                            </div>
+                        </div>
+                        
+                        <div class="quick-tags">
+                            <a href="katalog.html" class="tag">Novel Indonesia</a>
+                            <a href="katalog.html" class="tag">Pengembangan Diri</a>
+                            <a href="katalog.html" class="tag">Sastra</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rekomendasi Buku -->
+    <section class="py-5">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h2 class="section-title">Rekomendasi Buku</h2>
+                    <p class="section-subtitle">Dipilih oleh pustakawan, untuk menemani waktu bacamu</p>
+                </div>
+                <a href="katalog.html" class="text-decoration-none">
+                    Lihat semua buku <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="book-card">
+                        <div class="book-cover cover-brown">📖</div>
+                        <span class="badge badge-rekomendasi mb-2">Rekomendasi Utama</span>
+                        <h3 class="book-title">Filosofi Teras</h3>
+                        <p class="book-author">Henry Manampiring</p>
+                        <div class="book-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-text">4.8 (142)</span>
+                        </div>
+                        <span class="badge badge-tersedia mb-3">Tersedia - 8 eksemplar</span>
+                        <a href="detail-buku.html" class="btn btn-pustaka w-100">Pinjam Buku</a>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="book-card">
+                        <div class="book-cover cover-cream">📚</div>
+                        <span class="badge badge-rekomendasi mb-2">Rekomendasi Utama</span>
+                        <h3 class="book-title">Laut Bercerita</h3>
+                        <p class="book-author">Leila S. Chudori</p>
+                        <div class="book-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-text">4.9 (234)</span>
+                        </div>
+                        <span class="badge badge-tersedia mb-3">Tersedia - 5 eksemplar</span>
+                        <a href="detail-buku.html" class="btn btn-pustaka w-100">Pinjam Buku</a>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="book-card">
+                        <div class="book-cover cover-orange">📕</div>
+                        <span class="badge badge-rekomendasi mb-2">Rekomendasi Utama</span>
+                        <h3 class="book-title">Atomic Habits</h3>
+                        <p class="book-author">James Clear</p>
+                        <div class="book-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-text">4.7 (321)</span>
+                        </div>
+                        <span class="badge badge-tersedia mb-3">Tersedia - 12 eksemplar</span>
+                        <a href="detail-buku.html" class="btn btn-pustaka w-100">Pinjam Buku</a>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="book-card">
+                        <div class="book-cover cover-dark">📗</div>
+                        <h3 class="book-title">Sapiens</h3>
+                        <p class="book-author">Yuval Noah Harari</p>
+                        <div class="book-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-text">4.6 (189)</span>
+                        </div>
+                        <span class="badge badge-tersedia mb-3">Tersedia - 6 eksemplar</span>
+                        <a href="detail-buku.html" class="btn btn-pustaka w-100">Pinjam Buku</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Peminjaman Saya -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <div>
+                    <h2 class="section-title">Peminjaman Saya</h2>
+                    <p class="section-subtitle">Pantau buku yang sedang kamu pinjam</p>
+                </div>
+                <a href="pinjaman-saya.html" class="text-decoration-none">
+                    Riwayat peminjaman <i class="bi bi-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="alert-pustaka">
+                <div class="alert-content">
+                    <i class="bi bi-clock-history alert-icon"></i>
+                    <div>
+                        <strong>Batas waktu pengembalian segera tiba!</strong><br>
+                        <small>Kamu punya 2 buku yang harus dikembalikan dalam 3 hari.</small>
+                    </div>
+                </div>
+                <a href="pinjaman-saya.html" class="btn btn-sm btn-outline-pustaka">Perpanjang</a>
+            </div>
+
+            <div class="table-pustaka">
+                <table class="table table-hover mb-0">
+                    <thead>
+                        <tr>
+                            <th>Buku Dipinjam</th>
+                            <th>Tanggal Pinjam</th>
+                            <th>Batas Pengembalian</th>
+                            <th>Status</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="book-cover cover-orange" style="width: 50px; height: 70px; font-size: 1.5rem;">📕</div>
+                                    <div>
+                                        <strong>Atomic Habits</strong><br>
+                                        <small class="text-muted">James Clear</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>15 Okt 2026</td>
+                            <td>29 Okt 2026</td>
+                            <td><span class="badge badge-dipinjam">Dipinjam</span></td>
+                            <td>
+                                <a href="pinjaman-saya.html" class="btn btn-sm btn-outline-pustaka">Kembalikan</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="d-flex align-items-center gap-3">
+                                    <div class="book-cover cover-cream" style="width: 50px; height: 70px; font-size: 1.5rem;">📚</div>
+                                    <div>
+                                        <strong>Laut Bercerita</strong><br>
+                                        <small class="text-muted">Leila S. Chudori</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td>10 Okt 2026</td>
+                            <td>24 Okt 2026</td>
+                            <td><span class="badge badge-dipinjam">Dipinjam</span></td>
+                            <td>
+                                <a href="pinjaman-saya.html" class="btn btn-sm btn-outline-pustaka">Kembalikan</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ulasan Buku -->
+    <section class="py-5" id="ulasan">
+        <div class="container">
+            <h2 class="section-title">Ulasan Terbaru</h2>
+            <p class="section-subtitle">Lihat apa kata pembaca lain tentang buku favorit mereka</p>
+
+            <div class="row">
+                <div class="col-lg-4 mb-3">
+                    <div class="book-card">
+                        <div class="d-flex gap-3 mb-2">
+                            <div class="avatar-badge avatar-blue">NP</div>
+                            <div>
+                                <strong>Nur Pratama</strong>
+                                <small class="text-muted d-block">28 Oktober 2026</small>
+                            </div>
+                        </div>
+                        <p class="mb-2"><strong>Filosofi Teras</strong></p>
+                        <div class="mb-2">⭐⭐⭐⭐⭐</div>
+                        <p class="mb-0">Buku yang sangat bagus untuk memahami filosofi Stoikisme. Bahasa yang digunakan mudah dipahami dan banyak contoh praktis.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-3">
+                    <div class="book-card">
+                        <div class="d-flex gap-3 mb-2">
+                            <div class="avatar-badge avatar-pink">AF</div>
+                            <div>
+                                <strong>Ayu Fitriani</strong>
+                                <small class="text-muted d-block">25 Oktober 2026</small>
+                            </div>
+                        </div>
+                        <p class="mb-2"><strong>Laut Bercerita</strong></p>
+                        <div class="mb-2">⭐⭐⭐⭐⭐</div>
+                        <p class="mb-0">Cerita yang mengharukan dan membuka mata tentang sejarah Indonesia. Penulisan Leila luar biasa!</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 mb-3">
+                    <div class="book-card">
+                        <div class="d-flex gap-3 mb-2">
+                            <div class="avatar-badge avatar-orange">SR</div>
+                            <div>
+                                <strong>Siti Rahma</strong>
+                                <small class="text-muted d-block">20 Oktober 2026</small>
+                            </div>
+                        </div>
+                        <p class="mb-2"><strong>Atomic Habits</strong></p>
+                        <div class="mb-2">⭐⭐⭐⭐⭐</div>
+                        <p class="mb-0">Panduan praktis untuk membangun kebiasaan baik. Sangat membantu untuk produktivitas sehari-hari!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-pustaka">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="bi bi-book-half me-2"></i>Pustaka Senja</h5>
+                    <p>Perpustakaan digital untuk menemani perjalanan bacamu. Temukan, pinjam, dan bagikan cerita.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Tautan Cepat</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="katalog.html">Katalog Buku</a></li>
+                        <li><a href="pinjaman-saya.html">Peminjaman</a></li>
+                        <li><a href="admin.html">Panel Admin</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Kontak</h5>
+                    <p>Email: info@pustakasenja.id<br>
+                    Telepon: (031) 123-4567<br>
+                    Alamat: Surabaya, Indonesia</p>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <p class="copyright">Baca lebih banyak. Temukan lebih jauh. © 2026 Pustaka Senja</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Buku - Pustaka Senja</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-pustaka">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-book-half me-2"></i>Pustaka Senja
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="katalog.html">Rekomendasi Buku</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="pinjaman-saya.html">Peminjaman Saya</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#ulasan">Ulasan</a>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <div class="user-profile">
+                            <div class="user-avatar">AZ</div>
+                            <span class="text-white">Arzu Zia</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="py-3 bg-light">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Beranda</a></li>
+                    <li class="breadcrumb-item"><a href="katalog.html">Katalog</a></li>
+                    <li class="breadcrumb-item active">Detail Buku</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Book Detail -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="book-cover cover-orange" style="width: 100%; height: 500px; font-size: 8rem; border-radius: 12px;">📕</div>
+                </div>
+
+                <div class="col-lg-8">
+                    <span class="badge badge-rekomendasi mb-2">Rekomendasi Utama</span>
+                    <h1 class="section-title mb-3">Atomic Habits</h1>
+                    <p class="h5 text-muted mb-3">James Clear</p>
+
+                    <div class="book-rating mb-4">
+                        <span class="stars" style="font-size: 1.5rem;">⭐⭐⭐⭐⭐</span>
+                        <span class="h5 mb-0 ms-2">4.7</span>
+                        <span class="text-muted">(321 ulasan)</span>
+                    </div>
+
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <p class="mb-2"><strong>Penulis:</strong> James Clear</p>
+                            <p class="mb-2"><strong>ISBN:</strong> 978-0735211292</p>
+                            <p class="mb-2"><strong>Penerbit:</strong> Avery Publishing</p>
+                            <p class="mb-2"><strong>Jumlah Halaman:</strong> 320</p>
+                        </div>
+                        <div class="col-md-6">
+                            <p class="mb-2"><strong>Tahun Terbit:</strong> 2018</p>
+                            <p class="mb-2"><strong>Bahasa:</strong> English</p>
+                            <p class="mb-2"><strong>Kategori:</strong> <span class="badge badge-rekomendasi">Pengembangan Diri</span></p>
+                            <p class="mb-2"><strong>Ketersediaan:</strong> <span class="badge badge-tersedia">Tersedia - 12 eksemplar</span></p>
+                        </div>
+                    </div>
+
+                    <h4 class="mb-3">Deskripsi</h4>
+                    <p>No matter your goals, Atomic Habits offers a proven framework for improving—every day. James Clear, one of the world's leading experts on habit formation, reveals practical strategies that will teach you exactly how to form good habits, break bad ones, and master the tiny behaviors that lead to remarkable results.</p>
+                    
+                    <p>If you're having trouble changing your habits, the problem isn't you. The problem is your system. Bad habits repeat themselves again and again not because you don't want to change, but because you have the wrong system for change.</p>
+
+                    <p>Atomic Habits will reshape the way you think about progress and success, and give you the tools and strategies you need to transform your habits—whether you are a team looking to win a championship, an organization hoping to redefine an industry, or simply an individual who wishes to quit smoking, lose weight, reduce stress, or achieve any other goal.</p>
+
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="pinjaman-saya.html" class="btn btn-pustaka btn-lg">
+                            <i class="bi bi-bookmark-plus me-2"></i>Pinjam Buku
+                        </a>
+                        <button class="btn btn-outline-pustaka btn-lg">
+                            <i class="bi bi-heart me-2"></i>Tambah ke Favorit
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reviews Section -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h3 class="section-title mb-4">Ulasan Pembaca</h3>
+                </div>
+
+                <div class="col-lg-8">
+                    <div class="book-card mb-3">
+                        <div class="d-flex gap-3 mb-3">
+                            <div class="avatar-badge avatar-blue">NP</div>
+                            <div>
+                                <strong>Nur Pratama</strong>
+                                <small class="text-muted d-block">28 Oktober 2026</small>
+                            </div>
+                        </div>
+                        <div class="mb-2">⭐⭐⭐⭐⭐</div>
+                        <p class="mb-0">Buku yang luar biasa! Penjelasan tentang pembentukan kebiasaan sangat praktis dan mudah diterapkan. Highly recommended untuk siapa saja yang ingin mengubah hidupnya.</p>
+                    </div>
+
+                    <div class="book-card mb-3">
+                        <div class="d-flex gap-3 mb-3">
+                            <div class="avatar-badge avatar-pink">SR</div>
+                            <div>
+                                <strong>Siti Rahma</strong>
+                                <small class="text-muted d-block">20 Oktober 2026</small>
+                            </div>
+                        </div>
+                        <div class="mb-2">⭐⭐⭐⭐⭐</div>
+                        <p class="mb-0">Konsep atomic habits sangat menarik. Buku ini mengajarkan bahwa perubahan kecil yang konsisten bisa menghasilkan hasil yang besar. Must read!</p>
+                    </div>
+
+                    <div class="book-card mb-3">
+                        <div class="d-flex gap-3 mb-3">
+                            <div class="avatar-badge avatar-orange">BS</div>
+                            <div>
+                                <strong>Budi Santoso</strong>
+                                <small class="text-muted d-block">15 Oktober 2026</small>
+                            </div>
+                        </div>
+                        <div class="mb-2">⭐⭐⭐⭐</div>
+                        <p class="mb-0">Buku yang bagus dengan banyak contoh praktis. Beberapa konsep memang sudah pernah saya baca di buku lain, tapi James Clear menjelaskannya dengan lebih sistematis.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-pustaka">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="bi bi-book-half me-2"></i>Pustaka Senja</h5>
+                    <p>Perpustakaan digital untuk menemani perjalanan bacamu. Temukan, pinjam, dan bagikan cerita.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Tautan Cepat</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="katalog.html">Katalog Buku</a></li>
+                        <li><a href="pinjaman-saya.html">Peminjaman</a></li>
+                        <li><a href="admin.html">Panel Admin</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Kontak</h5>
+                    <p>Email: info@pustakasenja.id<br>
+                    Telepon: (031) 123-4567<br>
+                    Alamat: Surabaya, Indonesia</p>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <p class="copyright">Baca lebih banyak. Temukan lebih jauh. © 2026 Pustaka Senja</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
