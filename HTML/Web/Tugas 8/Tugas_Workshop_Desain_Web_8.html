@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Admin - Kursus Online</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <style>
+      :root {
+        --bs-light-rgb: 230, 228, 223;
+        --bs-dark-rgb: 20, 20, 20;
+        --bs-border-color: #dcdad3;
+        --bs-form-valid-color: #8c8a84;
+        --bs-form-valid-border-color: #8c8a84;
+        --bs-form-invalid-color: #d8d6d0;
+        --bs-form-invalid-border-color: #ffffff;
+      }
+
+      .card:not([data-bs-theme="dark"]),
+      .list-group-item:not(.active),
+      .dropdown-menu {
+        background-color: #f5f4f0;
+      }
+
+      .form-control:not([data-bs-theme="dark"] *),
+      .form-select:not([data-bs-theme="dark"] *),
+      .input-group-text:not([data-bs-theme="dark"] *) {
+        background-color: #ebe9e3;
+      }
+
+      .list-group-item.active,
+      .form-check-input:checked,
+      .dropdown-item:active {
+        background-color: #141414 !important;
+        border-color: #141414 !important;
+        color: #ffffff !important;
+      }
+
+      .form-control:focus,
+      .form-select:focus,
+      .form-check-input:focus {
+        border-color: #141414 !important;
+        box-shadow: 0 0 0 0.2rem rgba(20, 20, 20, 0.15) !important;
+      }
+
+      .form-range::-webkit-slider-thumb {
+        background: #141414 !important;
+      }
+      .form-range::-moz-range-thumb {
+        background: #141414 !important;
+      }
+    </style>
+  </head>
+  <body class="bg-light text-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="https://via.placeholder.com/30" alt="Logo" width="30" height="30" class="d-inline-block align-text-top rounded" />
+          Admin
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item"><a class="nav-link active" href="#">Dashboard</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Kursus</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Siswa</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Laporan</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Pengaturan</a></li>
+          </ul>
+
+          <form class="d-flex me-3" role="search">
+            <input class="form-control form-control-sm me-2" type="search" placeholder="Cari cepat..." />
+            <button class="btn btn-outline-light btn-sm" type="submit">Cari</button>
+          </form>
+
+          <ul class="navbar-nav">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                <img src="https://via.placeholder.com/25" alt="Admin" width="25" height="25" class="rounded-circle me-1" />
+                Admin
+              </a>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="#formProfil">Profil Saya</a></li>
+                <li><a class="dropdown-item" href="#">Pengaturan Akun</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item text-secondary fw-semibold" href="#">Logout</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid mt-4">
+      <div class="row">
+        <div class="col-lg-3 mb-4">
+          <h5 class="mb-3">Menu Cepat</h5>
+          <div class="list-group">
+            <a href="#" class="list-group-item list-group-item-action active d-flex justify-content-between align-items-center">
+              <span><i>📊</i> Dashboard</span>
+              <span class="badge bg-light text-dark rounded-pill">2</span>
+            </a>
+            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+              <span><i>📚</i> Kursus Aktif</span>
+              <span class="badge bg-dark rounded-pill">14</span>
+            </a>
+            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+              <span><i>📝</i> Tugas</span>
+              <span class="badge bg-secondary-subtle text-dark rounded-pill">5</span>
+            </a>
+            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+              <span><i>💬</i> Diskusi</span>
+              <span class="badge bg-secondary rounded-pill">9+</span>
+            </a>
+            <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+              <span><i>❓</i> Bantuan</span>
+              <span class="badge bg-dark rounded-pill">1</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-9">
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="mb-0">Manajemen Kursus Online</h4>
+            <div class="d-flex gap-2">
+              <div class="dropdown">
+                <button class="btn btn-outline-dark dropdown-toggle" type="button" data-bs-toggle="dropdown">Filter Data</button>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Semua Kursus</a></li>
+                  <li><a class="dropdown-item" href="#">Kursus Populer</a></li>
+                  <li><a class="dropdown-item" href="#">Kursus Terbaru</a></li>
+                  <li><hr class="dropdown-divider" /></li>
+                  <li><a class="dropdown-item" href="#">Arsip / Draft</a></li>
+                </ul>
+              </div>
+
+              <div class="dropdown">
+                <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">Pengaturan Cepat</button>
+                <div class="dropdown-menu dropdown-menu-end p-3" style="width: 280px">
+                  <form>
+                    <div class="mb-2">
+                      <label class="form-label">Tema Dashboard</label>
+                      <select class="form-select form-select-sm">
+                        <option>Light</option>
+                        <option>Dark</option>
+                        <option>Auto</option>
+                      </select>
+                    </div>
+                    <div class="mb-2">
+                      <label class="form-label">Batas Tampilan Baris</label>
+                      <input type="range" class="form-range" min="5" max="50" value="10" />
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                      <input class="form-check-input" type="checkbox" id="notifSwitch" checked />
+                      <label class="form-check-label" for="notifSwitch">Notifikasi Aktif</label>
+                    </div>
+                    <button type="submit" class="btn btn-dark btn-sm w-100">Terapkan</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card mb-4">
+            <div class="card-header bg-body-secondary text-dark fw-bold">Pencarian & Filter Lanjutan</div>
+            <div class="card-body">
+              <form class="row g-3 align-items-end">
+                <div class="col-md-5">
+                  <label class="form-label">Kata Kunci Kursus</label>
+                  <div class="input-group">
+                    <span class="input-group-text"><i>🔍</i></span>
+                    <input type="text" class="form-control" placeholder="Cari nama kursus atau instruktur..." />
+                  </div>
+                </div>
+                <div class="col-md-4">
+                  <label class="form-label">Kategori</label>
+                  <select class="form-select">
+                    <option value="">Semua Kategori</option>
+                    <option value="web">Pemrograman Web</option>
+                    <option value="uiux">Desain UI/UX</option>
+                    <option value="net">Jaringan Komputer</option>
+                  </select>
+                </div>
+                <div class="col-md-3 d-grid">
+                  <button type="submit" class="btn btn-dark">Terapkan Filter</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="card mb-4">
+            <div class="card-header bg-body-secondary text-dark fw-bold">Daftar Kursus Aktif</div>
+            <div class="list-group list-group-flush">
+              <div class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                  <h6 class="mb-1">Fullstack Web Development dengan Bootstrap 5</h6>
+                  <small class="text-muted">Instruktur: Ahmad Wijaya | Siswa: 120 | Rating: 4.8</small>
+                </div>
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-dark">Aksi</button>
+                  <button type="button" class="btn btn-sm btn-outline-dark dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown"></button>
+                  <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#">Lihat</a></li>
+                    <li><a class="dropdown-item" href="#">Edit</a></li>
+                    <li><hr class="dropdown-divider" /></li>
+                    <li><a class="dropdown-item text-secondary fw-semibold" href="#">Hapus</a></li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                  <h6 class="mb-1">Fundamental UI/UX & Prototyping</h6>
+                  <small class="text-muted">Instruktur: Siti Rahma | Siswa: 85 | Rating: 4.9</small>
+                </div>
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-dark">Aksi</button>
+                  <button type="button" class="btn btn-sm btn-outline-dark dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown"></button>
+                  <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item" href="#">Lihat</a></li>
+                    <li><a class="dropdown-item" href="#">Edit</a></li>
+                    <li><hr class="dropdown-divider" /></li>
+                    <li><a class="dropdown-item text-secondary fw-semibold" href="#">Hapus</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-md-7 mb-4">
+              <div class="card h-100">
+                <div class="card-header bg-dark text-white">
+                  <h6 class="mb-0">Form Tambah Kursus Baru</h6>
+                </div>
+                <div class="card-body">
+                  <form>
+                    <div class="mb-3">
+                      <label class="form-label">Judul Kursus</label>
+                      <div class="input-group">
+                        <span class="input-group-text"><i>📘</i></span>
+                        <input type="text" class="form-control" placeholder="Masukkan nama kursus" required />
+                      </div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label class="form-label">Kategori Kursus</label>
+                      <select class="form-select" required>
+                        <option value="">Pilih Kategori...</option>
+                        <option value="1">Pemrograman</option>
+                        <option value="2">Desain Grafis</option>
+                        <option value="3">Jaringan & Keamanan</option>
+                      </select>
+                    </div>
+
+                    <div class="mb-3">
+                      <label class="form-label">Deskripsi Kursus</label>
+                      <textarea class="form-control" rows="2" placeholder="Ringkasan materi kursus..."></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="quotaRange" class="form-label">Kapasitas Kuota Siswa: <span id="quotaValue">50</span> Orang</label>
+                      <input type="range" class="form-range" id="quotaRange" min="10" max="200" value="50" />
+                    </div>
+
+                    <div class="row mb-3">
+                      <div class="col-sm-6">
+                        <label class="form-label">Fasilitas Kursus</label>
+                        <div class="form-check">
+                          <input class="form-check-input" type="checkbox" id="sertifikat" checked />
+                          <label class="form-check-label" for="sertifikat">E-Sertifikat</label>
+                        </div>
+                        <div class="form-check">
+                          <input class="form-check-input" type="checkbox" id="modul" />
+                          <label class="form-check-label" for="modul">Modul PDF</label>
+                        </div>
+                      </div>
+                      <div class="col-sm-6">
+                        <label class="form-label">Tipe Kelas</label>
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio" name="tipeKelas" id="online" checked />
+                          <label class="form-check-label" for="online">Online</label>
+                        </div>
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio" name="tipeKelas" id="hybrid" />
+                          <label class="form-check-label" for="hybrid">Hybrid</label>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label class="form-label">Upload Silabus / Thumbnail</label>
+                      <input class="form-control" type="file" />
+                    </div>
+
+                    <div class="d-flex justify-content-end gap-2">
+                      <button type="reset" class="btn btn-secondary">Reset</button>
+                      <button type="submit" class="btn btn-dark">Simpan Kursus</button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-5 mb-4" id="formProfil">
+              <div class="card h-100 bg-dark text-white border-dark" data-bs-theme="dark">
+                <div class="card-header bg-black bg-opacity-25 text-white border-secondary">
+                  <h6 class="mb-0">Form Edit Profil Admin</h6>
+                </div>
+                <div class="card-body">
+                  <form>
+                    <div class="mb-3">
+                      <label class="form-label">Username Admin</label>
+                      <div class="input-group has-validation">
+                        <span class="input-group-text">@</span>
+                        <input type="text" class="form-control is-valid" value="admin_educourse" required />
+                        <div class="valid-feedback">Username tersedia dan valid!</div>
+                      </div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label class="form-label">Email Admin</label>
+                      <div class="input-group has-validation">
+                        <span class="input-group-text"><i>📧</i></span>
+                        <input type="email" class="form-control is-invalid" value="admin@salah-format" required />
+                        <div class="invalid-feedback">Masukkan format email yang benar.</div>
+                      </div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label class="form-label">Nama Lengkap</label>
+                      <input type="text" class="form-control is-valid" value="Administrator Utama" />
+                      <div class="valid-feedback">Nama profil telah sesuai.</div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label class="form-label">Preferensi Keamanan</label>
+                      <div class="form-check form-switch">
+                        <input class="form-check-input" type="checkbox" id="twoFactor" checked />
+                        <label class="form-check-label" for="twoFactor">Autentikasi 2 Faktor (2FA)</label>
+                      </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-light fw-semibold w-100">Update Profil</button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document.getElementById("quotaRange").addEventListener("input", function () {
+        document.getElementById("quotaValue").textContent = this.value;
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
