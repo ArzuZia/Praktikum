@@ -1,0 +1,47 @@
+:root
+{
+    scroll-behavior: smooth;
+}
+body
+{
+    font-family: 'Inter', sans-serif;
+}
+nav
+{
+    font-weight: bold;
+    transition: all;
+}
+.menu
+{
+    background-color: #c4c4c4;
+    box-shadow: 0 1px 18px -5px rgba(3, 3, 3, 0.5);
+    font-weight: bold;
+}
+.menu-animasi
+{
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: transform 0.2s ease-in-out, background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+.menu-animasi:hover
+{
+    transform: translateY(-3px);
+    color: blue;
+}
+.menu-animasi:active
+{
+    transform: translateY(-3px);
+    color: #ffffff !important;
+}
+.nav-link.menu-animasi.menu-animasi:hover
+{
+    color: blue !important; 
+}
+.text-biru
+{
+    color: hsl(214, 78%, 27%)
+}
+.text-kuning
+{
+    color: hsl(49, 97%, 52%);
+}

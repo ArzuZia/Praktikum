@@ -1,0 +1,26 @@
+html {
+  scroll-behavior: smooth;
+}
+/* Offset agar judul section tidak tertutup navbar fixed-top */
+section,
+#beranda {
+  scroll-margin-top: 56px;
+}
+body {
+  padding-top: 56px; /* tinggi navbar */
+}
+.hero {
+  min-height: 80vh;
+  background:
+    linear-gradient(rgba(13, 110, 253, 0.75), rgba(0, 0, 0, 0.65)),
+    url("https://picsum.photos/seed/hero-kampus/1600/900") center / cover no-repeat;
+}
+.text-justify {
+  text-align: justify;
+}
+.card {
+  transition: transform 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+}

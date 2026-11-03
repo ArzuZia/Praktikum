@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <!-- Meta viewport: wajib agar halaman responsif / mobile-friendly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Universitas Nusantara Mandiri | Profil Kampus</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- CSS eksternal (opsional) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- ===================== 1. HEADER + NAVBAR ===================== -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#beranda">🎓 UNM</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuUtama" aria-controls="menuUtama"
+                aria-expanded="false" aria-label="Buka menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuUtama">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#beranda">Beranda</a></li>
+            <li class="nav-item"><a class="nav-link" href="#tentang">Tentang Kampus</a></li>
+            <li class="nav-item"><a class="nav-link" href="#prodi">Program Studi</a></li>
+            <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+            <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Hero -->
+    <div id="beranda" class="hero text-white text-center d-flex align-items-center">
+      <div class="container">
+        <h1 class="display-4 fw-bold">Universitas Nusantara Mandiri</h1>
+        <p class="lead">Mencetak generasi unggul, berkarakter, dan siap bersaing di era digital.</p>
+        <a href="#prodi" class="btn btn-warning btn-lg me-2">Lihat Program Studi</a>
+        <a href="#kontak" class="btn btn-outline-light btn-lg">Hubungi Kami</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <!-- ===================== 2. TENTANG KAMPUS ===================== -->
+    <section id="tentang" class="py-5">
+      <div class="container">
+        <h2 class="text-center text-primary fw-bold mb-1">Tentang Kampus</h2>
+        <p class="text-center text-muted mb-5">Mengenal lebih dekat Universitas Nusantara Mandiri</p>
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-md-5">
+            <!-- Gambar: img-fluid + rounded + shadow -->
+            <img src="https://picsum.photos/seed/kampus-utama/700/500"
+                 class="img-fluid rounded shadow" alt="Gedung utama kampus">
+          </div>
+          <div class="col-12 col-md-7">
+            <h3 class="h4">Sejarah Singkat</h3>
+            <p class="text-justify">
+              Universitas Nusantara Mandiri (UNM) berdiri sejak tahun 1995 dengan komitmen
+              menyelenggarakan pendidikan tinggi yang berkualitas, inovatif, dan terjangkau.
+              Kini UNM memiliki lebih dari <strong>15.000 mahasiswa</strong> dan
+              <strong>600 dosen</strong> yang tersebar di 4 fakultas.
+            </p>
+            <blockquote class="blockquote border-start border-4 border-primary ps-3">
+              <p class="fst-italic">"Berilmu, Berkarya, Berbakti."</p>
+              <footer class="blockquote-footer">Motto <cite>UNM</cite></footer>
+            </blockquote>
+                            <tbody>
+                  <tr><th scope="row" class="text-start ps-3">Jumlah Mahasiswa</th><td>15.000+</td></tr>
+                  <tr><th scope="row" class="text-start ps-3">Jumlah Dosen</th><td>600</td></tr>
+                  <tr><th scope="row" class="text-start ps-3">Jumlah Fakultas</th><td>4</td></tr>
+                  <tr><th scope="row" class="text-start ps-3">Jumlah Program Studi</th><td>8</td></tr>
+                  <tr><th scope="row" class="text-start ps-3">Mitra Industri</th><td>120+</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===================== 3. PROGRAM STUDI (TABEL) ===================== -->
+    <section id="prodi" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center text-primary fw-bold mb-1">Program Studi</h2>
+        <p class="text-center text-muted mb-5">Pilihan program studi jenjang S1 dan D3</p>
+        <!-- TABEL 1: Daftar program studi (striped + hover + thead dark) -->
+        <h3 class="h5">1. Daftar Program Studi</h3>
+        <div class="table-responsive mb-5">
+          <table class="table table-striped table-hover align-middle">
+            <caption>Tabel 1 – Program studi (Striped + Hover)</caption>
+            <thead class="table-dark">
+              <tr>
+                <th scope="col">No</th>
+                <th scope="col">Program Studi</th>
+                <th scope="col">Fakultas</th>
+                <th scope="col">Jenjang</th>
+                <th scope="col">Akreditasi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">1</th><td>Teknik Informatika</td><td>Fakultas Teknik</td><td>S1</td><td><span class="badge bg-success">A</span></td></tr>
+              <tr><th scope="row">2</th><td>Sistem Informasi</td><td>Fakultas Teknik</td><td>S1</td><td><span class="badge bg-success">A</span></td></tr>
+              <tr><th scope="row">3</th><td>Manajemen</td><td>Fakultas Ekonomi</td><td>S1</td><td><span class="badge bg-primary">B</span></td></tr>
+              <tr><th scope="row">4</th><td>Akuntansi</td><td>Fakultas Ekonomi</td><td>S1</td><td><span class="badge bg-success">A</span></td></tr>
+              <tr><th scope="row">5</th><td>Pendidikan Bahasa Inggris</td><td>Fakultas Keguruan</td><td>S1</td><td><span class="badge bg-primary">B</span></td></tr>
+              <tr><th scope="row">6</th><td>Keperawatan</td><td>Fakultas Kesehatan</td><td>D3</td><td><span class="badge bg-warning text-dark">Baik</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- TABEL 2: Jadwal pendaftaran (bordered + warna baris kontekstual) -->
+        <h3 class="h5">2. Jadwal Penerimaan Mahasiswa Baru</h3>
+        <div class="table-responsive mb-5">
+          <table class="table table-bordered text-center align-middle bg-white">
+            <caption>Tabel 2 – Jadwal PMB (Bordered + Warna Kontekstual)</caption>
+            <thead class="table-primary">
+              <tr>
+                <th>Gelombang</th>
+                <th>Periode Pendaftaran</th>
+                <th>Tes Seleksi</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="table-secondary">
+                <td>Gelombang 1</td><td>Jan – Mar 2026</td><td>5 April 2026</td><td>Ditutup</td>
+              </tr>
+              <tr class="table-success">
+                <td>Gelombang 2</td><td>Apr – Jun 2026</td><td>5 Juli 2026</td><td>Dibuka</td>
+              </tr>
+              <tr class="table-warning">
+                <td>Gelombang 3</td><td>Jul – Agu 2026</td><td>1 September 2026</td><td>Segera</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+      <section id="galeri" class="py-5">
+      <div class="container">
+        <h2 class="text-center text-primary fw-bold mb-1">Galeri Kampus</h2>
+        <p class="text-center text-muted mb-5">Suasana dan fasilitas di lingkungan UNM</p>
+        <div class="row g-4">
+          <!-- Card dengan card-img-top -->
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://picsum.photos/seed/perpustakaan/600/400" class="card-img-top" alt="Perpustakaan">
+              <div class="card-body">
+                <h5 class="card-title">Perpustakaan</h5>
+                <p class="card-text text-muted">Ribuan koleksi buku dan jurnal digital.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://picsum.photos/seed/laboratorium/600/400" class="card-img-top" alt="Laboratorium">
+              <div class="card-body">
+                <h5 class="card-title">Laboratorium</h5>
+                <p class="card-text text-muted">Lab komputer dan sains berstandar industri.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <div class="card h-100 shadow-sm">
+              <img src="https://picsum.photos/seed/auditorium/600/400" class="card-img-top" alt="Auditorium">
+              <div class="card-body">
+                <h5 class="card-title">Auditorium</h5>
+                <p class="card-text text-muted">Kapasitas 1.000 orang untuk seminar dan wisuda.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Variasi styling gambar Bootstrap -->
+        <h3 class="h5 text-center mt-5 mb-3">Variasi Tampilan Gambar</h3>
+        <div class="row g-4 text-center">
+          <div class="col-6 col-md-3">
+            <img src="https://picsum.photos/seed/taman/400/300" class="img-fluid img-thumbnail" alt="Taman kampus">
+            <p class="small text-muted mt-1">img-thumbnail</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="https://picsum.photos/seed/olahraga/400/400" class="img-fluid rounded-circle" alt="Lapangan olahraga">
+            <p class="small text-muted mt-1">rounded-circle</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="https://picsum.photos/seed/kantin/400/300" class="img-fluid rounded-4 shadow" alt="Kantin">
+            <p class="small text-muted mt-1">rounded + shadow</p>
+          </div>
+          <div class="col-6 col-md-3">
+            <img src="https://picsum.photos/seed/asrama/400/300" class="img-fluid rounded border border-primary border-3" alt="Asrama mahasiswa">
+            <p class="small text-muted mt-1">border berwarna</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ===================== 5. FOOTER (KONTAK) ===================== -->
+  <footer id="kontak" class="bg-dark text-light pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h5 class="text-warning">Universitas Nusantara Mandiri</h5>
+          <p class="small">Mencetak generasi unggul, berkarakter, dan siap bersaing di era digital.</p>
+           </div>
+        <div class="col-12 col-md-4">
+          <h5 class="text-warning">Kontak</h5>
+          <ul class="list-unstyled small">
+            <li>📍 Jl. Pendidikan No. 123, Jakarta 12345</li>
+            <li>📞 (021) 1234-5678</li>
+            <li>✉️ <a href="mailto:info@unm.ac.id" class="link-light">info@unm.ac.id</a></li>
+            <li>🕐 Senin – Jumat, 08.00 – 16.00 WIB</li>
+          </ul>
+        </div>
+        <div class="col-12 col-md-4">
+          <h5 class="text-warning">Tautan Cepat</h5>
+          <ul class="list-unstyled small">
+            <li><a href="#tentang" class="link-light">Tentang Kampus</a></li>
+            <li><a href="#prodi" class="link-light">Program Studi</a></li>
+            <li><a href="#galeri" class="link-light">Galeri Kampus</a></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="border-secondary">
+      <p class="text-center small text-secondary mb-0">&copy; 2026 Universitas Nusantara Mandiri. Tugas 01 – Bootstrap.</p>
+    </div>
+  </footer>
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

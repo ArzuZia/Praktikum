@@ -1,0 +1,482 @@
+/* Pustaka Senja Design System - Based on Original Mockups */
+
+/* ========== ROOT VARIABLES ========== */
+:root {
+    /* Colors from mockup */
+    --primary-brown: #4A3428;
+    --dark-brown: #3D1F1A;
+    --cream: #F5E6D3;
+    --light-cream: #F5EFE7;
+    --white: #FFFFFF;
+    --accent-orange: #D97D54;
+    --light-orange: #F4A460;
+    --text-dark: #2C2416;
+    --text-gray: #6B6B6B;
+    --border-light: #E5DDD5;
+    --success-green: #4CAF50;
+    --warning-yellow: #FFF4E5;
+    --alert-red: #E74C3C;
+}
+
+/* ========== BASE STYLES ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;
+    color: var(--text-dark);
+    background-color: var(--white);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Merriweather', Georgia, 'Times New Roman', serif;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--text-dark);
+}
+
+/* ========== NAVBAR ========== */
+.navbar-pustaka {
+    background-color: var(--primary-brown) !important;
+    padding: 1rem 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar-pustaka .navbar-brand {
+    font-family: 'Merriweather', serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--white) !important;
+}
+
+.navbar-pustaka .nav-link {
+    color: rgba(255,255,255,0.85) !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem !important;
+    transition: color 0.3s ease;
+}
+
+.navbar-pustaka .nav-link:hover,
+.navbar-pustaka .nav-link.active {
+    color: var(--white) !important;
+}
+
+.navbar-pustaka .user-profile {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.navbar-pustaka .user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: var(--accent-orange);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+/* ========== HERO SECTION ========== */
+.hero-pustaka {
+    background: linear-gradient(135deg, var(--cream) 0%, var(--light-cream) 100%);
+    padding: 4rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-pustaka .hero-label {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-gray);
+    margin-bottom: 1rem;
+}
+
+.hero-pustaka h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--text-dark);
+}
+
+.hero-pustaka .hero-subtitle {
+    font-size: 1.1rem;
+    color: var(--text-gray);
+    margin-bottom: 2rem;
+}
+
+.search-box {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.search-box .form-control {
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    padding: 0.75rem 1rem;
+    font-size: 0.95rem;
+}
+
+.search-box .form-control:focus {
+    border-color: var(--primary-brown);
+    box-shadow: 0 0 0 3px rgba(74, 52, 40, 0.1);
+}
+
+.quick-tags {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.quick-tags .tag {
+    padding: 0.5rem 1rem;
+    background: var(--white);
+    border: 1px solid var(--border-light);
+    border-radius: 20px;
+    font-size: 0.875rem;
+    color: var(--text-dark);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.quick-tags .tag:hover {
+    background: var(--primary-brown);
+    color: var(--white);
+    border-color: var(--primary-brown);
+}
+
+/* ========== BUTTONS ========== */
+.btn-pustaka {
+    background-color: var(--primary-brown);
+    color: var(--white);
+    border: none;
+    padding: 0.75rem 2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-pustaka:hover {
+    background-color: var(--dark-brown);
+    color: var(--white);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.btn-outline-pustaka {
+    background-color: transparent;
+    color: var(--primary-brown);
+    border: 2px solid var(--primary-brown);
+    padding: 0.75rem 2rem;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-pustaka:hover {
+    background-color: var(--primary-brown);
+    color: var(--white);
+}
+
+/* ========== BOOK CARDS ========== */
+.book-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid var(--border-light);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.book-card:hover {
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    transform: translateY(-4px);
+}
+
+.book-cover {
+    width: 100%;
+    aspect-ratio: 2/3;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.book-cover.cover-brown { background: linear-gradient(135deg, #8B6914 0%, #6B5310 100%); }
+.book-cover.cover-cream { background: linear-gradient(135deg, #D4A574 0%, #B8935A 100%); }
+.book-cover.cover-orange { background: linear-gradient(135deg, #D97D54 0%, #B85C34 100%); }
+.book-cover.cover-dark { background: linear-gradient(135deg, #4A3428 0%, #3D1F1A 100%); }
+
+.book-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--text-dark);
+}
+
+.book-author {
+    font-size: 0.9rem;
+    color: var(--text-gray);
+    margin-bottom: 0.75rem;
+}
+
+.book-rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.book-rating .stars {
+    color: #FFA500;
+}
+
+.book-rating .rating-text {
+    font-size: 0.875rem;
+    color: var(--text-gray);
+}
+
+.badge-pustaka {
+    padding: 0.35rem 0.75rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-tersedia { background: #E8F5E9; color: #2E7D32; }
+.badge-dipinjam { background: #FFF3E0; color: #E65100; }
+.badge-habis { background: #FFEBEE; color: #C62828; }
+.badge-dikembalikan { background: #E3F2FD; color: #1565C0; }
+.badge-rekomendasi { background: #FFF8E1; color: #F57C00; border: 1px solid #FFB74D; }
+
+/* ========== SECTION STYLES ========== */
+.section-title {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--text-dark);
+}
+
+.section-subtitle {
+    color: var(--text-gray);
+    margin-bottom: 2rem;
+}
+
+/* ========== ADMIN SIDEBAR ========== */
+.admin-sidebar {
+    background-color: var(--dark-brown);
+    min-height: 100vh;
+    padding: 2rem 0;
+    color: var(--white);
+    position: relative;
+}
+
+.admin-sidebar .brand {
+    padding: 0 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.admin-sidebar .brand h4 {
+    color: var(--white);
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+}
+
+.admin-sidebar .brand small {
+    color: rgba(255,255,255,0.7);
+    text-transform: uppercase;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+}
+
+.admin-sidebar .nav-link {
+    color: rgba(255,255,255,0.8);
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    transition: all 0.3s ease;
+}
+
+.admin-sidebar .nav-link:hover,
+.admin-sidebar .nav-link.active {
+    background-color: var(--cream);
+    color: var(--text-dark);
+}
+
+.admin-sidebar .nav-link i {
+    width: 20px;
+}
+
+/* ========== STATS CARDS ========== */
+.stat-card {
+    background: var(--white);
+    border-radius: 12px;
+    padding: 1.5rem;
+    border: 1px solid var(--border-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.stat-card .stat-info h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+    color: var(--text-dark);
+}
+
+.stat-card .stat-info p {
+    font-size: 0.875rem;
+    color: var(--text-gray);
+    margin: 0;
+}
+
+.stat-card .stat-icon {
+    font-size: 2.5rem;
+    opacity: 0.15;
+}
+
+/* ========== TABLES ========== */
+.table-pustaka {
+    background: var(--white);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border-light);
+}
+
+.table-pustaka thead {
+    background-color: var(--light-cream);
+}
+
+.table-pustaka th {
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--text-dark);
+    padding: 1rem;
+    border-bottom: 2px solid var(--border-light);
+}
+
+.table-pustaka td {
+    padding: 1rem;
+    vertical-align: middle;
+}
+
+.table-pustaka tbody tr {
+    border-bottom: 1px solid var(--border-light);
+    transition: background-color 0.2s ease;
+}
+
+.table-pustaka tbody tr:hover {
+    background-color: var(--light-cream);
+}
+
+/* ========== AVATAR BADGES ========== */
+.avatar-badge {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: var(--white);
+}
+
+.avatar-blue { background-color: #2196F3; }
+.avatar-orange { background-color: #FF9800; }
+.avatar-pink { background-color: #E91E63; }
+.avatar-purple { background-color: #9C27B0; }
+.avatar-green { background-color: #4CAF50; }
+
+/* ========== ALERT BOX ========== */
+.alert-pustaka {
+    background-color: var(--warning-yellow);
+    border-left: 4px solid #FFC107;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.alert-pustaka .alert-content {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.alert-pustaka .alert-icon {
+    font-size: 1.5rem;
+    color: #F57C00;
+}
+
+/* ========== FOOTER ========== */
+.footer-pustaka {
+    background-color: var(--dark-brown);
+    color: rgba(255,255,255,0.8);
+    padding: 3rem 0 1.5rem;
+    margin-top: 4rem;
+}
+
+.footer-pustaka h5 {
+    color: var(--white);
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.footer-pustaka a {
+    color: rgba(255,255,255,0.8);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-pustaka a:hover {
+    color: var(--accent-orange);
+}
+
+.footer-pustaka .footer-divider {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    margin: 2rem 0 1rem;
+}
+
+.footer-pustaka .copyright {
+    text-align: center;
+    font-size: 0.875rem;
+    color: rgba(255,255,255,0.6);
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .hero-pustaka h1 {
+        font-size: 2rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .stat-card {
+        margin-bottom: 1rem;
+    }
+}
