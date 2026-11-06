@@ -8,9 +8,16 @@ int jumlah(int nilai[], int n, float mean);
 int main()
 {
     int nilai[MAX], n = 0;
+    float rata;
+    int total;
 
     input(nilai, &n);
+    rata = mean(nilai, n);
+    total = jumlah(nilai, n, rata);
+    printf("Rata - rata data tersebut : %.1f\n", rata);
+    printf("Jumlah data yang diatas rata - rata : %d\n", total);
 
+    return 0;
 }
 
 void input(int nilai[], int *n)
@@ -41,5 +48,14 @@ float mean(int nilai[], int n)
 
 int jumlah(int nilai[], int n, float mean)
 {
-    int i;
+    int i, data = 0;
+
+    for(i = 0; i < n; i++)
+    {
+        if(nilai[i] > mean)
+        {
+            data = data + 1;
+        }
+    }
+    return data;
 }
