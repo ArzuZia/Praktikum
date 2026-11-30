@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peminjaman Saya · Pustaka Senja</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 50'><path d='M5 24.5c9.5-2.8 19-1.8 27 3 8-4.8 17.5-5.8 27-3V43c-9.5-2.8-19-1.8-27 3-8-4.8-17.5-5.8-27-3z' fill='%233d2520'/><path d='M21 24a11 11 0 0 1 22 0z' fill='%23d4a373'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 64 50">
+      <path d="M32 3v5M20.5 7l2.3 4M43.5 7l-2.3 4M11.5 14l3.8 2.4M52.5 14l-3.8 2.4" stroke="#D4A373" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      <path d="M21 24a11 11 0 0 1 22 0z" fill="#D4A373"/>
+      <path d="M5 24.5c9.5-2.8 19-1.8 27 3 8-4.8 17.5-5.8 27-3V43c-9.5-2.8-19-1.8-27 3-8-4.8-17.5-5.8-27-3z" fill="#FDF0DC"/>
+      <path d="M32 27.5V46" stroke="#D4A373" stroke-width="1.4"/>
+      <rect x="4" y="45.5" width="56" height="3.5" rx="1.75" fill="#D4A373"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  </svg>
+
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-senja sticky-top">
+    <div class="container">
+      <a class="brand-senja" href="beranda.html">
+        <svg class="brand-senja__mark" aria-hidden="true"><use href="#logo"/></svg>
+        <span>
+          <span class="brand-senja__name">Pustaka <em>Senja</em></span>
+          <span class="brand-senja__tag">Perpustakaan Digital</span>
+        </span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navAnggota" aria-controls="navAnggota" aria-expanded="false" aria-label="Buka navigasi">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navAnggota">
+        <ul class="navbar-nav mx-auto gap-lg-2 my-3 my-lg-0">
+          <li class="nav-item"><a class="nav-link" href="beranda.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="rekomendasi.html">Rekomendasi Buku</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="peminjaman.html">Peminjaman Saya</a></li>
+          <li class="nav-item"><a class="nav-link" href="ulasan.html">Ulasan</a></li>
+        </ul>
+        <div class="dropdown">
+          <button class="btn btn-sm d-flex align-items-center gap-2 text-white border-0 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <span class="avatar-senja">AZ</span>
+            <span>Arzu Zia</span>
+          </button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            <li class="px-3 py-2 border-bottom">
+              <strong class="d-block small">Arzu Zia</strong>
+              <span class="text-muted-senja" style="font-size:0.75rem;">AGT-001 · Anggota</span>
+            </li>
+            <li><a class="dropdown-item small" href="peminjaman.html">Peminjaman Saya</a></li>
+            <li><a class="dropdown-item small" href="login.html">Keluar</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4">
+    <div id="alertPesan" class="alert alert-success d-none" role="status"></div>
+
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+      <div>
+        <h1 class="font-serif h2 mb-1">Peminjaman Saya</h1>
+        <p class="text-muted-senja mb-0">Daftar buku yang sedang kamu pinjam beserta riwayat pengembaliannya.</p>
+      </div>
+      <a href="rekomendasi.html" class="btn btn-senja btn-sm">Cari Buku Lain</a>
+    </div>
+
+    <!-- Pengingat -->
+    <div class="notice-senja d-flex flex-wrap align-items-center gap-3 p-3 mb-4">
+      <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+      <p class="mb-0 small flex-grow-1">Jangan lupa, buku <strong>Pulang</strong> perlu dikembalikan paling lambat <strong>17 Okt 2026</strong>.</p>
+      <span class="badge bg-white text-dark">Pengingat</span>
+    </div>
+
+    <!-- Tabel Sedang Dipinjam -->
+    <section class="kartu-senja mb-4">
+      <h2 class="font-serif h5 mb-3">Sedang Dipinjam</h2>
+      <div class="table-responsive">
+        <table class="table table-hover tabel-senja mb-0">
+          <thead>
+            <tr>
+              <th>Buku Dipinjam</th>
+              <th>Tanggal Pinjam</th>
+              <th>Batas Kembali</th>
+              <th>Status</th>
+              <th class="text-end">Aksi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <div class="d-flex align-items-center gap-3">
+                  <div class="cover cover--dark cover--mini" aria-hidden="true"><span class="cover__title">Pulang</span></div>
+                  <div><strong class="d-block">Pulang</strong><span class="small text-muted-senja">Tere Liye</span></div>
+                </div>
+              </td>
+              <td class="angka-tabular">10 Okt 2026</td>
+              <td class="angka-tabular">17 Okt 2026</td>
+              <td><span class="badge badge-tan">Dipinjam</span></td>
+              <td class="text-end">
+                <div class="d-inline-flex gap-2">
+                  <button type="button" class="btn btn-senja btn-sm" data-pesan="Permintaan pengembalian buku Pulang telah dikirim." data-nonaktif="true" data-label-baru="Dikembalikan">Kembalikan</button>
+                  <a href="ulasan.html" class="btn btn-outline-senja btn-sm">Tulis Ulasan</a>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <div class="d-flex align-items-center gap-3">
+                  <div class="cover cover--mini" aria-hidden="true"><span class="cover__title">Bumi Manusia</span></div>
+                  <div><strong class="d-block">Bumi Manusia</strong><span class="small text-muted-senja">Pramoedya Ananta Toer</span></div>
+                </div>
+              </td>
+              <td class="angka-tabular">14 Okt 2026</td>
+              <td class="angka-tabular">21 Okt 2026</td>
+              <td><span class="badge badge-tan">Dipinjam</span></td>
+              <td class="text-end">
+                <div class="d-inline-flex gap-2">
+                  <button type="button" class="btn btn-senja btn-sm" data-pesan="Permintaan pengembalian buku Bumi Manusia telah dikirim." data-nonaktif="true" data-label-baru="Dikembalikan">Kembalikan</button>
+                  <a href="ulasan.html" class="btn btn-outline-senja btn-sm">Tulis Ulasan</a>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Riwayat Pengembalian -->
+    <section class="kartu-senja">
+      <h2 class="font-serif h5 mb-3">Riwayat Peminjaman</h2>
+      <div class="table-responsive">
+        <table class="table table-hover tabel-senja mb-0">
+          <thead>
+            <tr>
+              <th>Judul Buku</th>
+              <th>Penulis</th>
+              <th>Tanggal Pinjam</th>
+              <th>Tanggal Kembali</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="fw-semibold">Filosofi Teras</td>
+              <td>Henry Manampiring</td>
+              <td class="angka-tabular">01 Okt 2026</td>
+              <td class="angka-tabular">07 Okt 2026</td>
+              <td><span class="badge badge-cream">Dikembalikan</span></td>
+            </tr>
+            <tr>
+              <td class="fw-semibold">Laskar Pelangi</td>
+              <td>Andrea Hirata</td>
+              <td class="angka-tabular">20 Sep 2026</td>
+              <td class="angka-tabular">26 Sep 2026</td>
+              <td><span class="badge badge-cream">Dikembalikan</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-senja py-4 mt-4">
+    <div class="container text-center text-md-end">
+      Baca lebih banyak. Temukan lebih jauh. © 2026 Pustaka Senja
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

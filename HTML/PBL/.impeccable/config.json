@@ -1,0 +1,32 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-11-23T03:35:00.345Z",
+        "reason": "user confirmed: user requested keeping existing visual appearance unchanged (tampilannya tetep sama)"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "html/peminjaman.html"
+        ],
+        "createdAt": "2026-11-23T03:35:00.352Z",
+        "reason": "Agent: false positive on .cover--mini book spine border-left styling"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "html/admin-buku.html"
+        ],
+        "createdAt": "2026-11-23T03:35:00.357Z",
+        "reason": "Agent: false positive on .cover--mini book spine border-left styling"
+      }
+    ]
+  }
+}

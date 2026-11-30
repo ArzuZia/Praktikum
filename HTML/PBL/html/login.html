@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk · Pustaka Senja</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 50'><path d='M5 24.5c9.5-2.8 19-1.8 27 3 8-4.8 17.5-5.8 27-3V43c-9.5-2.8-19-1.8-27 3-8-4.8-17.5-5.8-27-3z' fill='%233d2520'/><path d='M21 24a11 11 0 0 1 22 0z' fill='%23d4a373'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 64 50">
+      <path d="M32 3v5M20.5 7l2.3 4M43.5 7l-2.3 4M11.5 14l3.8 2.4M52.5 14l-3.8 2.4" stroke="#D4A373" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      <path d="M21 24a11 11 0 0 1 22 0z" fill="#D4A373"/>
+      <path d="M5 24.5c9.5-2.8 19-1.8 27 3 8-4.8 17.5-5.8 27-3V43c-9.5-2.8-19-1.8-27 3-8-4.8-17.5-5.8-27-3z" fill="#FDF0DC"/>
+      <path d="M32 27.5V46" stroke="#D4A373" stroke-width="1.4"/>
+      <rect x="4" y="45.5" width="56" height="3.5" rx="1.75" fill="#D4A373"/>
+    </symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  </svg>
+
+  <main class="container-fluid p-0">
+    <div class="row g-0 min-vh-100">
+      <!-- Sisi Kiri: Identitas & Ilustrasi Sampul -->
+      <section class="col-lg-6 login-hero-col d-flex flex-column justify-content-between p-4 p-lg-5">
+        <a class="brand-senja" href="login.html">
+          <svg class="brand-senja__mark" aria-hidden="true"><use href="#logo"/></svg>
+          <span>
+            <span class="brand-senja__name">Pustaka <em>Senja</em></span>
+            <span class="brand-senja__tag">Perpustakaan Digital</span>
+          </span>
+        </a>
+
+        <div class="d-none d-lg-flex justify-content-end my-4">
+          <div class="login-books-stack" aria-hidden="true">
+            <div class="cover login-book-back">
+              <span class="cover__author">Henry Manampiring</span>
+              <span class="cover__title">Filosofi Teras</span>
+              <span class="cover__line"></span>
+              <span class="cover__sub">Filsafat untuk hidup yang lebih tenang.</span>
+              <span class="cover__ring"></span>
+            </div>
+            <div class="cover cover--dark login-book-front">
+              <span class="cover__author">Leila S. Chudori</span>
+              <span class="cover__title">Laut Bercerita</span>
+              <span class="cover__line"></span>
+              <span class="cover__sub">Tentang ingatan yang tetap tinggal.</span>
+              <span class="cover__ring"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-4 mt-lg-0">
+          <h1 class="font-serif display-6 fw-medium mb-3" style="color:#fdf0dc;">Setiap buku yang terawat membuka cerita baru.</h1>
+          <p class="mb-0" style="color:#ebd5bd;">Satu halaman, satu penemuan. Temukan kembali hangatnya membaca di Pustaka Senja.</p>
+        </div>
+      </section>
+
+      <!-- Sisi Kanan: Kartu Login Bersih -->
+      <section class="col-lg-6 d-flex flex-column justify-content-center align-items-center p-4 p-lg-5">
+        <div class="kartu-senja w-100 p-4 p-md-5 shadow-sm" style="max-width:440px;">
+          <h2 class="font-serif h3 fw-medium mb-1">Masuk ke Pustaka Senja</h2>
+          <p class="text-muted-senja mb-4">Lanjutkan perjalanan bacamu atau kelola koleksi perpustakaan.</p>
+
+          <!-- Pembeda Peran Anggota / Admin (Bootstrap Pills) -->
+          <div class="role-switch-bar nav nav-pills d-grid mb-4" style="grid-template-columns:1fr 1fr;" id="roleTab" role="tablist" aria-label="Pilih peran akun">
+            <button type="button" class="nav-link active" id="tab-anggota" data-bs-toggle="pill" data-bs-target="#pane-anggota" role="tab" aria-controls="pane-anggota" aria-selected="true">Anggota</button>
+            <button type="button" class="nav-link" id="tab-admin" data-bs-toggle="pill" data-bs-target="#pane-admin" role="tab" aria-controls="pane-admin" aria-selected="false">Admin</button>
+          </div>
+
+          <div class="tab-content" id="roleTabContent">
+            <div class="tab-pane show active" id="pane-anggota" role="tabpanel" aria-labelledby="tab-anggota" tabindex="0">
+              <form action="beranda.html" method="get">
+                <div class="mb-3">
+                  <label for="identitasAnggota" class="form-label fw-semibold small">Email atau ID Anggota</label>
+                  <input type="text" class="form-control" id="identitasAnggota" placeholder="nama@email.com atau AGT-001" autocomplete="username">
+                </div>
+
+                <div class="mb-3">
+                  <label for="sandiAnggota" class="form-label fw-semibold small">Kata Sandi</label>
+                  <div class="input-group">
+                    <input type="password" class="form-control" id="sandiAnggota" placeholder="Masukkan kata sandi" autocomplete="current-password">
+                    <button class="btn btn-outline-senja" type="button" data-toggle-password="#sandiAnggota" aria-label="Tampilkan kata sandi" aria-pressed="false">
+                      <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="form-check mb-4">
+                  <input class="form-check-input" type="checkbox" id="ingatAnggota">
+                  <label class="form-check-label small" for="ingatAnggota">Ingat saya</label>
+                </div>
+
+                <button type="submit" class="btn btn-senja w-100 py-2">Masuk</button>
+              </form>
+            </div>
+
+            <div class="tab-pane" id="pane-admin" role="tabpanel" aria-labelledby="tab-admin" tabindex="0">
+              <form action="admin.html" method="get">
+                <div class="mb-3">
+                  <label for="identitasAdmin" class="form-label fw-semibold small">Email atau ID Admin</label>
+                  <input type="text" class="form-control" id="identitasAdmin" placeholder="admin@pustakasenja.id atau ADM-001" autocomplete="username">
+                </div>
+
+                <div class="mb-3">
+                  <label for="sandiAdmin" class="form-label fw-semibold small">Kata Sandi</label>
+                  <div class="input-group">
+                    <input type="password" class="form-control" id="sandiAdmin" placeholder="Masukkan kata sandi" autocomplete="current-password">
+                    <button class="btn btn-outline-senja" type="button" data-toggle-password="#sandiAdmin" aria-label="Tampilkan kata sandi" aria-pressed="false">
+                      <svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="form-check mb-4">
+                  <input class="form-check-input" type="checkbox" id="ingatAdmin">
+                  <label class="form-check-label small" for="ingatAdmin">Ingat saya</label>
+                </div>
+
+                <button type="submit" class="btn btn-senja w-100 py-2">Masuk</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <p class="text-muted-senja small mt-4 mb-0">Baca lebih banyak. Temukan lebih jauh. © 2026</p>
+      </section>
+    </div>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="../js/login.js"></script>
+</body>
+</html>

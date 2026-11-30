@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kelola Rekomendasi · Pustaka Senja</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 50'><path d='M5 24.5c9.5-2.8 19-1.8 27 3 8-4.8 17.5-5.8 27-3V43c-9.5-2.8-19-1.8-27 3-8-4.8-17.5-5.8-27-3z' fill='%233d2520'/><path d='M21 24a11 11 0 0 1 22 0z' fill='%23d4a373'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true">
+    <symbol id="logo" viewBox="0 0 64 50">
+      <path d="M32 3v5M20.5 7l2.3 4M43.5 7l-2.3 4M11.5 14l3.8 2.4M52.5 14l-3.8 2.4" stroke="#D4A373" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+      <path d="M21 24a11 11 0 0 1 22 0z" fill="#D4A373"/>
+      <path d="M5 24.5c9.5-2.8 19-1.8 27 3 8-4.8 17.5-5.8 27-3V43c-9.5-2.8-19-1.8-27 3-8-4.8-17.5-5.8-27-3z" fill="#FDF0DC"/>
+      <path d="M32 27.5V46" stroke="#D4A373" stroke-width="1.4"/>
+      <rect x="4" y="45.5" width="56" height="3.5" rx="1.75" fill="#D4A373"/>
+    </symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1"/><rect x="13.5" y="3.5" width="7" height="7" rx="1"/><rect x="3.5" y="13.5" width="7" height="7" rx="1"/><rect x="13.5" y="13.5" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><path d="m16 6 4 14M12 6v14M8 8v12M4 4v16"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4M12 16h4M8 11h.01M8 16h.01"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5M21 12H9"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  </svg>
+
+  <header class="navbar navbar-dark navbar-senja d-lg-none sticky-top px-3">
+    <button class="btn text-white p-1 border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebarAdmin" aria-controls="sidebarAdmin" aria-label="Buka menu admin">
+      <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+    </button>
+    <span class="font-serif fs-5 text-white">Pustaka <em style="color:var(--tan);">Senja</em></span>
+    <span class="avatar-senja avatar-soft">AZ</span>
+  </header>
+
+  <div class="d-lg-flex admin-shell">
+    <aside class="offcanvas-lg offcanvas-start sidebar-senja p-3 d-flex flex-column" tabindex="-1" id="sidebarAdmin" aria-labelledby="sidebarAdminLabel">
+      <div class="d-flex align-items-center justify-content-between pb-3 mb-3 border-bottom" style="border-color:rgba(253,240,220,0.2)!important;">
+        <a class="brand-senja" href="admin.html" id="sidebarAdminLabel">
+          <svg class="brand-senja__mark" style="width:38px;height:30px;" aria-hidden="true"><use href="#logo"/></svg>
+          <span>
+            <span class="brand-senja__name fs-5">Pustaka <em>Senja</em></span>
+            <span class="brand-senja__tag">Panel Admin</span>
+          </span>
+        </a>
+        <button type="button" class="btn-close btn-close-white d-lg-none" data-bs-dismiss="offcanvas" data-bs-target="#sidebarAdmin" aria-label="Tutup menu"></button>
+      </div>
+
+      <nav class="nav flex-column sidebar-nav gap-1 mb-auto" aria-label="Menu admin">
+        <a class="nav-link" href="admin.html"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg>Ringkasan</a>
+        <a class="nav-link" href="admin-buku.html"><svg class="icon" aria-hidden="true"><use href="#i-library"/></svg>Manajemen Buku</a>
+        <a class="nav-link active" aria-current="page" href="admin-rekomendasi.html"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>Kelola Rekomendasi</a>
+        <a class="nav-link" href="admin-laporan.html"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"/></svg>Laporan Pinjam</a>
+        <a class="nav-link" href="admin-pengguna.html"><svg class="icon" aria-hidden="true"><use href="#i-users"/></svg>Manajemen Pengguna</a>
+      </nav>
+
+      <div class="d-flex align-items-center gap-2 pt-3 mt-4 border-top" style="border-color:rgba(253,240,220,0.2)!important;">
+        <span class="avatar-senja avatar-soft">AZ</span>
+        <div class="flex-grow-1 small">
+          <strong class="d-block">Arzu Zia</strong>
+          <span style="color:#e6ccb0;font-size:0.75rem;">Administrator</span>
+        </div>
+        <a href="login.html" class="btn btn-sm text-white border-0" title="Keluar" aria-label="Keluar">
+          <svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg>
+        </a>
+      </div>
+    </aside>
+
+    <main class="flex-grow-1 p-3 p-md-4 p-lg-5">
+      <div id="alertPesan" class="alert alert-success d-none" role="status"></div>
+
+      <div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+        <div>
+          <h1 class="font-serif h2 mb-1">Kelola Rekomendasi Buku</h1>
+          <p class="text-muted-senja mb-0">Aktifkan saklar untuk menampilkan buku sebagai rekomendasi utama pada halaman anggota.</p>
+        </div>
+        <span class="badge badge-tan px-3 py-2 angka-tabular"><span id="jumlahRekomendasi">4</span> rekomendasi aktif</span>
+      </div>
+
+      <section class="kartu-senja">
+        <div class="mb-3" style="max-width:340px;">
+          <label for="inputCari" class="visually-hidden">Cari buku</label>
+          <input type="search" id="inputCari" class="form-control form-control-sm" placeholder="Cari judul buku...">
+        </div>
+
+        <div class="table-responsive">
+          <table class="table table-hover tabel-senja mb-0">
+            <thead>
+              <tr>
+                <th>Judul &amp; Penulis</th>
+                <th>Kategori</th>
+                <th>Rating</th>
+                <th>Tampilkan di Rekomendasi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-item>
+                <td><strong class="d-block">Filosofi Teras</strong><span class="small text-muted-senja">Henry Manampiring</span></td>
+                <td>Pengembangan Diri</td>
+                <td class="fw-semibold angka-tabular">4,8 / 5</td>
+                <td>
+                  <div class="form-check form-switch">
+                    <input class="form-check-input switch-rekomendasi" type="checkbox" role="switch" id="rek1" data-judul="Filosofi Teras" checked>
+                    <label class="form-check-label small" for="rek1">Aktif</label>
+                  </div>
+                </td>
+              </tr>
+              <tr data-item>
+                <td><strong class="d-block">Laut Bercerita</strong><span class="small text-muted-senja">Leila S. Chudori</span></td>
+                <td>Novel</td>
+                <td class="fw-semibold angka-tabular">4,9 / 5</td>
+                <td>
+                  <div class="form-check form-switch">
+                    <input class="form-check-input switch-rekomendasi" type="checkbox" role="switch" id="rek2" data-judul="Laut Bercerita" checked>
+                    <label class="form-check-label small" for="rek2">Aktif</label>
+                  </div>
+                </td>
+              </tr>
+              <tr data-item>
+                <td><strong class="d-block">Laskar Pelangi</strong><span class="small text-muted-senja">Andrea Hirata</span></td>
+                <td>Novel</td>
+                <td class="fw-semibold angka-tabular">4,8 / 5</td>
+                <td>
+                  <div class="form-check form-switch">
+                    <input class="form-check-input switch-rekomendasi" type="checkbox" role="switch" id="rek3" data-judul="Laskar Pelangi" checked>
+                    <label class="form-check-label small" for="rek3">Aktif</label>
+                  </div>
+                </td>
+              </tr>
+              <tr data-item>
+                <td><strong class="d-block">Atomic Habits</strong><span class="small text-muted-senja">James Clear</span></td>
+                <td>Pengembangan Diri</td>
+                <td class="fw-semibold angka-tabular">4,9 / 5</td>
+                <td>
+                  <div class="form-check form-switch">
+                    <input class="form-check-input switch-rekomendasi" type="checkbox" role="switch" id="rek4" data-judul="Atomic Habits" checked>
+                    <label class="form-check-label small" for="rek4">Aktif</label>
+                  </div>
+                </td>
+              </tr>
+              <tr data-item>
+                <td><strong class="d-block">Pulang</strong><span class="small text-muted-senja">Tere Liye</span></td>
+                <td>Novel</td>
+                <td class="fw-semibold angka-tabular">4,7 / 5</td>
+                <td>
+                  <div class="form-check form-switch">
+                    <input class="form-check-input switch-rekomendasi" type="checkbox" role="switch" id="rek5" data-judul="Pulang">
+                    <label class="form-check-label small" for="rek5">Nonaktif</label>
+                  </div>
+                </td>
+              </tr>
+              <tr data-item>
+                <td><strong class="d-block">Bumi Manusia</strong><span class="small text-muted-senja">Pramoedya Ananta Toer</span></td>
+                <td>Sastra</td>
+                <td class="fw-semibold angka-tabular">4,9 / 5</td>
+                <td>
+                  <div class="form-check form-switch">
+                    <input class="form-check-input switch-rekomendasi" type="checkbox" role="switch" id="rek6" data-judul="Bumi Manusia">
+                    <label class="form-check-label small" for="rek6">Nonaktif</label>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p id="pesanKosong" class="text-center text-muted-senja small mt-3 mb-0 d-none">Buku tidak ditemukan.</p>
+      </section>
+
+      <footer class="footer-senja pt-4 mt-5">
+        Panel Administrasi Pustaka Senja © 2026
+      </footer>
+    </main>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>
